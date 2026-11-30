@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pablo Quinteiro Bernal</title>
+<meta name="description" content="Pablo Quinteiro Bernal. Business Factory BioTrack Manager y Business Strategy Manager en BIOGA. Desarrollo de negocio biotech, inversión y gestión de programas. Cofundador de GalBiotec.">
+<meta property="og:title" content="Pablo Quinteiro Bernal">
+<meta property="og:description" content="Pablo Quinteiro Bernal. Business Factory BioTrack Manager y Business Strategy Manager en BIOGA. Desarrollo de negocio biotech, inversión y gestión de programas. Cofundador de GalBiotec.">
+<meta property="og:type" content="profile">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://pabloquinteirobernal.github.io/es/">
+<meta property="og:url" content="https://pabloquinteirobernal.github.io/es/">
+<meta property="og:image" content="https://pabloquinteirobernal.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://pabloquinteirobernal.github.io/og.jpg">
+<meta name="theme-color" content="#0B1230">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1230'/%3E%3Ccircle cx='32' cy='36' r='17' fill='%23FF8A1F'/%3E%3C/svg%3E">
+<style>@font-face{font-family:"Bricolage";font-style:normal;font-weight:200 800;font-stretch:75% 100%;font-display:swap;src:url(../fonts/c448593f42.woff2) format("woff2")}@font-face{font-family:"Fraunces";font-style:italic;font-weight:300 800;font-display:swap;src:url(../fonts/d30d396037.woff2) format("woff2")}@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(../fonts/adbdfd9a78.woff2) format("woff2")}
+:root{
+  /* one visual world, taken from his own photos: night navy and suit cobalt, one sunset orange, granite bone.
+     v3: photo-led. Spacing on one scale (--sec, --gut), every section opens with the same header block */
+  --ink:#0B1230; --navy:#131D49; --cobalt:#2747F5; --sky:#C9D5FF; --sun:#FF8A1F; --sun-2:#FFC670;
+  --bone:#F3EEE4; --bone-2:#E6DFD1; --paper-ink:#121934; --muted:#5A6283; --line:rgba(255,255,255,.18); --pline:rgba(18,25,52,.16);
+  --display:"Bricolage","Arial Narrow",Impact,system-ui,sans-serif;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --gut:clamp(20px,5.4vw,88px);
+  --sec:clamp(76px,11vw,148px);
+  --r:16px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--ink);color:var(--bone);font-family:var(--body);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+p,h1,h2,h3,figure,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;text-align:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+em,.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.wrap{padding-inline:var(--gut);max-width:1360px;margin-inline:auto}
+.kick{font-family:var(--display);font-stretch:75%;font-weight:600;font-size:.86rem;letter-spacing:.16em;text-transform:uppercase;display:flex;gap:.8em;align-items:center}
+.kick b{font-weight:800;color:var(--sun)}
+.kick::after{content:"";height:1px;flex:1;background:currentColor;opacity:.25;max-width:140px}
+h2{font-family:var(--display);font-stretch:82%;font-weight:700;font-size:clamp(2.3rem,7.2vw,5.4rem);line-height:.95;letter-spacing:-.025em;margin-top:.35em;text-wrap:balance}
+h2 em{font-weight:400;letter-spacing:-.02em}
+.h3k{font-family:var(--display);font-stretch:75%;font-size:.86rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--sun-2)}
+.sh{display:grid;gap:18px}
+.sh .lead{max-width:52ch;opacity:.84}
+@media (min-width:900px){.sh{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:72px;align-items:end}.sh .lead{padding-bottom:.5em}}
+.grain::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");opacity:.16;mix-blend-mode:overlay;pointer-events:none;z-index:1}
+figure{position:relative}
+.src{display:inline-flex;gap:8px;align-items:center;margin-top:22px;font-weight:700;font-size:.92rem;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--sun)}
+.src::after{content:"↗"}
+
+/* progress + top bar */
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--sun);transform-origin:0 50%;transform:scaleX(0);z-index:60}
+.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:18px;padding:10px var(--gut);background:rgba(11,18,48,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.mono{font-family:var(--display);font-weight:800;font-stretch:75%;letter-spacing:.04em;text-decoration:none;font-size:1.2rem;display:flex;align-items:center;gap:8px}
+.mono i{width:12px;height:12px;border-radius:50%;background:var(--sun);display:block}
+.top nav{margin-left:auto;display:none;gap:24px;font-size:.92rem}
+.top nav a{text-decoration:none;opacity:.8;padding:6px 0}
+.top nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--sun)}
+.pill{margin-left:auto;display:inline-flex;align-items:center;min-height:40px;padding:6px 16px;border-radius:99px;background:var(--bone);color:var(--paper-ink);font-weight:700;font-size:.9rem;text-decoration:none;transition:transform .2s,background .2s}
+.pill:hover{background:var(--sun)}
+@media (min-width:900px){.top nav{display:flex}.pill{margin-left:0}}
+@media (min-width:1200px){body{font-size:18px}.sh .lead{font-size:1.06rem}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 78% 70%,#1B2C7A 0%,var(--navy) 42%,var(--ink) 100%);height:clamp(680px,172vw,800px);isolation:isolate}
+.sun{position:absolute;z-index:0;width:min(86vw,560px);aspect-ratio:1;border-radius:50%;left:50%;bottom:-6%;translate:-50% 0;background:radial-gradient(circle at 50% 38%,var(--sun-2),var(--sun) 58%,#F0600F 100%);box-shadow:0 0 120px 20px rgba(255,138,31,.28)}
+.name{position:absolute;z-index:1;left:var(--gut);right:var(--gut);top:clamp(18px,5vw,40px);font-family:var(--display);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:clamp(4rem,20.5vw,7.4rem);line-height:.84;letter-spacing:-.02em}
+.name .row{display:block;overflow:hidden;padding-top:.06em}
+.name .row:nth-child(2){margin-block:-.04em .02em;overflow:visible}
+.name .l{display:block}
+.name .row:nth-child(2) .l{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.035em;color:var(--sun-2);font-size:.98em;line-height:.9;padding-bottom:.06em}
+.cut{position:absolute;z-index:2;bottom:0;left:50%;translate:-50% 0;height:min(64%,560px);width:auto;max-width:none;filter:drop-shadow(0 30px 40px rgba(4,8,30,.45))}
+.hero-foot{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:90px var(--gut) 22px;background:linear-gradient(180deg,rgba(11,18,48,0),rgba(11,18,48,.86) 46%,var(--ink))}
+.hero-foot .role{font-size:1.02rem;max-width:34ch;font-weight:500}
+.hero-foot .loc{margin-top:8px;font-family:var(--display);font-stretch:75%;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sun-2)}
+.badge{position:absolute;z-index:4;right:calc(var(--gut) - 6px);top:42%;width:104px;height:104px}
+.badge svg{width:100%;height:100%;display:block}
+.badge text{font-family:var(--display);font-stretch:80%;font-weight:700;font-size:11.4px;letter-spacing:.14em;fill:var(--bone);text-transform:uppercase}
+.badge .dot{fill:var(--sun)}
+@media (min-width:900px){
+  .hero{height:clamp(600px,52vw,820px)}
+  .name{font-size:clamp(7rem,13.2vw,13.6rem);top:clamp(26px,3.4vw,54px)}
+  .sun{left:auto;right:6%;translate:0 0;width:min(40vw,600px);bottom:-10%}
+  .cut{left:auto;right:calc(6% + min(40vw,600px)/2);translate:50% 0;height:92%}
+  .hero-foot{background:none;padding:0 var(--gut) 34px;right:auto;max-width:46%}
+  .hero-foot .role{font-size:1.2rem}
+  .badge{right:auto;left:calc(var(--gut) + min(38vw,520px));top:auto;bottom:34px;width:128px;height:128px}
+}
+
+/* thesis */
+.thesis{position:relative;background:var(--ink)}
+.thesis figure{position:relative;overflow:hidden;aspect-ratio:4/5}
+.thesis figure img{width:100%;height:112%;object-fit:cover;object-position:70% 40%}
+.thesis figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,18,48,0) 55%,var(--ink) 100%)}
+.thesis .txt{position:relative;z-index:2;padding:8px var(--gut) 70px;margin-top:-90px}
+.big{font-family:var(--display);font-stretch:84%;font-weight:600;font-size:clamp(1.9rem,6.6vw,4.3rem);line-height:1.04;letter-spacing:-.02em;margin-top:.5em;max-width:17ch}
+.big .w{transition:opacity .5s ease}
+.big em{color:var(--sun-2)}
+.how{margin-top:22px;font-size:1.06rem;max-width:40ch;padding-left:14px;border-left:3px solid var(--sun)}
+.cap{font-size:.82rem;opacity:.7;margin-top:22px;max-width:44ch}
+@media (min-width:900px){
+  .thesis{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;min-height:640px}
+  .thesis figure{grid-column:1/-1;grid-row:1;aspect-ratio:auto;height:clamp(620px,56vw,860px)}
+  .thesis figure img{object-position:60% 35%}
+  .thesis figure::after{background:linear-gradient(90deg,rgba(11,18,48,.94) 0%,rgba(11,18,48,.78) 34%,rgba(11,18,48,0) 62%)}
+  .thesis .txt{grid-column:1;grid-row:1;align-self:center;margin:0;padding:60px var(--gut)}
+  .big{max-width:13ch}
+}
+
+/* photo ribbon (filled by script with the wall photos) */
+.ribbon{background:var(--ink);padding:10px 0 40px;overflow:hidden}
+.ribbon .track{display:flex;gap:12px;padding-right:12px;width:max-content;align-items:center}
+.ribbon img{height:clamp(130px,26vw,250px);width:auto;max-width:none;border-radius:12px;flex:none}
+.ribbon img:nth-child(odd){height:clamp(110px,22vw,210px)}
+
+/* marquee */
+.marq{background:var(--sun);color:var(--ink);overflow:hidden;border-block:2px solid var(--ink);padding:14px 0}
+.marq .track{display:flex;gap:0;width:max-content}
+.marq span{font-family:var(--display);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:clamp(1.5rem,4.6vw,2.8rem);letter-spacing:-.01em;white-space:nowrap;padding-right:.5em}
+.marq span::after{content:"✳";padding-left:.5em;font-weight:400}
+.marq span.alt{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.02em}
+.marq.places{background:var(--bone);color:var(--paper-ink);border-color:var(--ink)}
+
+/* now: Business Factory BioTrack */
+.now{position:relative;background:linear-gradient(180deg,var(--ink) 0%,#0F1B58 46%,var(--ink) 100%);padding:var(--sec) 0;overflow:hidden;isolation:isolate}
+.now .glow{position:absolute;z-index:-1;width:min(120vw,1100px);aspect-ratio:1;border-radius:50%;right:-30%;top:4%;background:radial-gradient(circle,rgba(39,71,245,.55),rgba(39,71,245,0) 62%)}
+.now h2 em{color:var(--sun-2)}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:clamp(34px,5vw,64px)}
+.collage figure{overflow:hidden;border-radius:var(--r);background:#0d1433}
+.collage img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.collage figure:hover img{transform:scale(1.04)}
+.collage figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;font-size:.78rem;line-height:1.3;background:linear-gradient(180deg,rgba(6,10,30,0),rgba(6,10,30,.82));color:#fff}
+.c1{grid-column:1/-1;aspect-ratio:3/2}
+.c1 img{object-position:46% 30%}
+.c2{aspect-ratio:4/5}
+.c2 img{object-position:60% 18%}
+.c3{aspect-ratio:4/5}
+.c3 img{object-position:62% 40%}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.facts li{border:1px solid var(--line);border-radius:var(--r);padding:18px 16px 16px;background:rgba(255,255,255,.04);display:grid;gap:2px;align-content:start}
+.fnum{font-family:var(--display);font-stretch:75%;font-weight:800;font-size:clamp(3.2rem,12vw,5.6rem);line-height:.82;color:var(--sun);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.facts strong{font-family:var(--display);font-stretch:84%;font-size:1.22rem;line-height:1.1;margin-top:8px}
+.facts li>span:last-child{font-size:.9rem;opacity:.78}
+.two{display:grid;gap:44px;margin-top:clamp(44px,6vw,80px)}
+.mlist{margin-top:16px;display:grid;gap:14px;counter-reset:m}
+.mlist li{position:relative;padding-left:46px;max-width:52ch;font-size:1.06rem}
+.mlist li::before{counter-increment:m;content:counter(m,decimal-leading-zero);position:absolute;left:0;top:.1em;font-family:var(--display);font-stretch:75%;font-weight:800;color:var(--sun);font-size:1rem;letter-spacing:.06em}
+.steps{margin-top:18px;position:relative;display:grid;gap:0}
+.steps li{position:relative;padding:0 0 22px 34px;font-family:var(--display);font-stretch:84%;font-weight:700;font-size:1.26rem;line-height:1.15}
+.steps li i{position:absolute;left:0;top:.18em;width:16px;height:16px;border-radius:50%;background:var(--ink);border:2px solid var(--sun);z-index:1}
+.steps li::before{content:"";position:absolute;left:7px;top:.3em;bottom:-.3em;width:2px;background:var(--line)}
+.steps li:last-child::before{display:none}
+.steps li:last-child{padding-bottom:0}
+.steps li:last-child i{background:var(--sun);box-shadow:0 0 0 6px rgba(255,138,31,.22)}
+@media (min-width:900px){
+  .collage{grid-template-columns:1.72fr 1fr;grid-template-rows:1fr 1fr;height:clamp(460px,46vw,660px);gap:14px}
+  .c1{grid-column:1;grid-row:1/3;aspect-ratio:auto}
+  .c2,.c3{aspect-ratio:auto}
+  .c3 img{object-position:60% 30%}
+  .facts{grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
+  .facts li{padding:24px 22px 22px}
+  .two{grid-template-columns:1.1fr 1fr;gap:88px}
+}
+
+/* people: numbers counted in people, then speaking, mentoring and community */
+.people{background:var(--bone);color:var(--paper-ink);padding:var(--sec) 0;position:relative}
+.people h2 em{color:var(--cobalt)}
+.people .lead{color:#2B3254;opacity:1}
+.num .pre{font-weight:400;color:var(--sun);margin-right:.04em}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:34px 22px;margin-top:clamp(34px,5vw,64px)}
+.stat{border-top:2px solid var(--paper-ink);padding-top:12px}
+.num{font-family:var(--display);font-stretch:75%;font-weight:800;font-size:clamp(4rem,17vw,9.5rem);line-height:.86;letter-spacing:-.03em;color:var(--cobalt);font-variant-numeric:tabular-nums;display:block}
+.num i{font-style:normal;color:var(--sun)}
+.stat p{margin-top:10px;font-size:.95rem;max-width:28ch;color:#2B3254}
+@media (min-width:900px){.sgrid{grid-template-columns:repeat(3,1fr);gap:64px 48px}}
+
+/* work index */
+.work{background:var(--ink);padding:var(--sec) 0}
+.idxl{margin-top:clamp(34px,5vw,64px);border-bottom:1px solid var(--line)}
+.acc{border-top:1px solid var(--line)}
+.acc h3{font:inherit}
+.acc h3 button{width:100%;display:grid;grid-template-columns:auto 1fr auto;gap:4px 16px;align-items:center;padding:22px 0;transition:padding .3s}
+.acc .n{font-family:var(--display);font-stretch:75%;font-weight:700;font-size:.84rem;letter-spacing:.14em;color:var(--sun);align-self:start;padding-top:.45em}
+.acc .t{font-family:var(--display);font-stretch:84%;font-weight:700;font-size:clamp(1.55rem,5.6vw,2.9rem);line-height:1.02;letter-spacing:-.02em;transition:color .25s,transform .35s cubic-bezier(.2,.7,.2,1);text-wrap:balance}
+.acc .t small{display:block;font-family:var(--display);font-stretch:75%;font-weight:600;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);opacity:.85;margin-top:8px;line-height:1.3}
+.acc .tease{display:none;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--sun-2);text-align:right;white-space:nowrap}
+.acc .pm{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--line);position:relative;transition:transform .4s cubic-bezier(.2,.7,.2,1),background .25s,border-color .25s}
+.acc .pm::before,.acc .pm::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:currentColor;translate:-50% -50%}
+.acc .pm::after{rotate:90deg;transition:rotate .4s}
+.acc.open .pm{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.acc.open .pm::after{rotate:0deg}
+.acc h3 button:hover .t{color:var(--sun-2);transform:translateX(6px)}
+.acc h3 button:hover .pm{border-color:var(--sun)}
+.panel{display:grid;grid-template-rows:1fr}
+.pin{overflow:hidden;min-height:0}
+.pg{display:grid;gap:22px;padding:4px 0 36px}
+.media{border-radius:var(--r);overflow:hidden}
+.media.ph{aspect-ratio:4/3;background:#0d1433}
+.media.ph img{width:100%;height:100%;object-fit:cover}
+#nura .media.ph img{object-position:50% 12%}
+.media figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;font-size:.78rem;background:linear-gradient(180deg,rgba(6,10,30,0),rgba(6,10,30,.82));color:#fff}
+.poster{position:relative;aspect-ratio:4/3;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;transform-style:preserve-3d;transition:transform .25s ease}
+.poster .bigstat{font-family:var(--display);font-stretch:75%;font-weight:800;font-size:clamp(5.4rem,30vw,12rem);line-height:.8;letter-spacing:-.04em;position:relative;z-index:2}
+.poster .bigstat.words{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(3rem,13vw,6rem);line-height:.92;letter-spacing:-.03em}
+.poster .pcap{position:relative;z-index:2;font-weight:600;font-size:.98rem;max-width:26ch;margin-top:12px}
+.poster::before,.poster::after{content:"";position:absolute;z-index:0}
+.p-sun{background:var(--sun);color:var(--ink)}
+.p-sun::before{width:78%;aspect-ratio:1;border-radius:50%;right:-22%;top:-30%;background:var(--sun-2)}
+.p-sun::after{inset:0;background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(11,18,48,.07) 22px 24px)}
+.p-cobalt{background:var(--cobalt);color:#fff}
+.p-cobalt::before{inset:0;background:radial-gradient(circle,rgba(255,255,255,.34) 1.6px,transparent 2px) 0 0/22px 22px;-webkit-mask-image:linear-gradient(135deg,#000,transparent 70%);mask-image:linear-gradient(135deg,#000,transparent 70%)}
+.p-cobalt::after{width:60%;aspect-ratio:1;border-radius:50%;right:-18%;bottom:-34%;border:2px solid rgba(255,255,255,.55)}
+.p-bone{background:var(--bone);color:var(--paper-ink)}
+.p-bone::before{width:46%;aspect-ratio:1;border-radius:50%;right:8%;top:10%;background:var(--sun)}
+.p-bone::after{width:46%;aspect-ratio:1;border-radius:50%;right:-6%;top:22%;background:var(--cobalt);mix-blend-mode:multiply}
+.p-ink{background:var(--navy);color:var(--bone);border:1px solid var(--line)}
+.p-ink::before{inset:0;background:linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/44px 44px}
+.p-ink::after{width:22%;aspect-ratio:1;border-radius:50%;right:10%;top:12%;background:var(--sun)}
+.ctext .context{opacity:.84;max-width:58ch}
+.ctext .mine{margin-top:16px;padding-left:16px;border-left:3px solid var(--sun);max-width:58ch}
+.lab{display:block;font-family:var(--display);font-stretch:75%;font-weight:700;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sun-2);margin-bottom:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips li{border:1px solid var(--line);border-radius:99px;padding:6px 13px;font-size:.86rem;font-weight:600;font-variant-numeric:tabular-nums}
+@media (min-width:900px){
+  .acc h3 button{grid-template-columns:64px 1fr auto auto;gap:6px 28px;padding:30px 0}
+  .acc .tease{display:block}
+  .pg{grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:64px;align-items:center;padding:6px 0 58px 92px}
+  .media.ph,.poster{aspect-ratio:5/4}
+  .poster{padding:30px}
+}
+
+/* path */
+.path{background:var(--bone);color:var(--paper-ink);padding:var(--sec) 0;overflow:hidden}
+.path h2 em{color:var(--cobalt)}
+.path .kick::after{opacity:.3}
+.railwrap{position:relative;margin-top:clamp(34px,5vw,64px)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px var(--gut) 22px;scrollbar-width:none;cursor:grab;scroll-padding-inline:var(--gut)}
+.rail::-webkit-scrollbar{display:none}
+.rail.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.chap{flex:none;scroll-snap-align:start;width:min(78vw,380px);position:relative}
+.cimg{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--bone-2)}
+.cimg img{width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;user-select:none;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.chap:hover .cimg img{transform:scale(1.04)}
+.cimg figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;font-size:.78rem;background:linear-gradient(180deg,rgba(6,10,30,0),rgba(6,10,30,.8));color:#fff}
+.c-usc img{object-position:50% 40%}
+.c-bt2 img{object-position:60% 30%}
+.cimg.typo{background:var(--cobalt);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;position:relative;isolation:isolate}
+.cimg.typo::before{content:"";position:absolute;width:74%;aspect-ratio:1;border-radius:50%;right:-20%;top:-16%;background:var(--sun);z-index:-1}
+.cimg.typo::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.3) 1.6px,transparent 2px) 0 0/22px 22px;-webkit-mask-image:linear-gradient(200deg,transparent 30%,#000);mask-image:linear-gradient(200deg,transparent 30%,#000);z-index:-1}
+.cimg.typo span{font-family:var(--serif);font-style:italic;font-size:clamp(5rem,26vw,8rem);line-height:.86;letter-spacing:-.04em}
+.cimg.typo small{font-family:var(--display);font-stretch:75%;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.84rem;margin-top:10px}
+.cn{position:absolute;z-index:2;left:14px;top:12px;font-family:var(--display);font-stretch:75%;font-weight:800;font-size:.84rem;letter-spacing:.14em;color:#fff;background:rgba(11,18,48,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:4px 10px;border-radius:99px}
+.chap .when{margin-top:16px;font-family:var(--display);font-stretch:75%;font-weight:700;font-size:.84rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt)}
+.chap h3{font-family:var(--display);font-stretch:84%;font-weight:700;font-size:1.62rem;line-height:1.04;letter-spacing:-.02em;margin-top:4px;text-wrap:balance}
+.chap .what{margin-top:6px;font-weight:600}
+.chap .note{margin-top:6px;color:#2B3254;font-size:.95rem}
+.roles{margin-top:12px;display:grid;gap:6px}
+.roles li{padding:9px 12px;border:1px solid var(--pline);border-radius:12px;display:grid;gap:0;font-weight:600;font-size:.92rem;line-height:1.3}
+.roles li span{font-weight:400;opacity:.75;font-variant-numeric:tabular-nums;font-size:.86rem}
+.chap.cur .when{color:#C4560A}
+.ctrl{display:flex;gap:10px;align-items:center;padding-top:6px}
+.ctrl button{width:48px;height:48px;border-radius:50%;border:2px solid currentColor;font-size:1.2rem;font-weight:700;text-align:center;transition:background .2s,color .2s}
+.path .ctrl button:hover{background:var(--paper-ink);color:var(--bone)}
+.rbar{flex:1;max-width:280px;height:3px;background:var(--pline);border-radius:3px;margin-left:12px;overflow:hidden}
+.rbar i{display:block;height:100%;width:100%;background:var(--cobalt);transform-origin:0 50%;transform:scaleX(.2)}
+@media (min-width:900px){.chap{width:min(31vw,400px)}.rail{gap:24px}}
+
+/* trio inside people */
+.trio{display:grid;gap:30px;margin-top:clamp(56px,8vw,110px);padding-top:clamp(30px,4vw,48px);border-top:2px solid var(--paper-ink)}
+.trio h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.9rem,5.6vw,2.6rem);line-height:1;letter-spacing:-.02em;color:var(--cobalt)}
+.trio p{margin-top:12px;max-width:42ch;color:#2B3254}
+@media (min-width:900px){.trio{grid-template-columns:repeat(3,1fr);gap:48px}}
+
+/* lightbox, shared by every photo on the page */
+dialog.lb{border:0;padding:0;background:transparent;width:min(96vw,1200px);max-width:none;max-height:none;color:var(--bone);overflow:visible}
+dialog.lb::backdrop{background:rgba(6,10,30,.93)}
+dialog.lb img{max-width:100%;max-height:76vh;width:auto;height:auto;border-radius:10px;margin:0 auto}
+dialog.lb p{font-size:.9rem;margin-top:12px;text-align:center;padding:0 54px}
+dialog.lb p .lk{display:block;font-family:var(--display);font-stretch:75%;font-weight:700;color:var(--sun);letter-spacing:.14em;font-size:.78rem;margin-top:6px}
+dialog.lb button{position:absolute;width:46px;height:46px;border-radius:50%;background:var(--bone);color:var(--paper-ink);font-weight:800;text-align:center;font-size:1.1rem;z-index:2}
+dialog.lb .x{right:4px;top:-54px}
+dialog.lb .lp{left:4px;bottom:-6px}
+dialog.lb .ln{right:4px;bottom:-6px}
+@media (min-width:900px){dialog.lb .lp{left:-62px;bottom:auto;top:calc(50% - 40px)}dialog.lb .ln{right:-62px;bottom:auto;top:calc(50% - 40px)}dialog.lb{width:min(84vw,1200px)}}
+
+/* beyond */
+.beyond{background:var(--cobalt);color:#fff;padding:var(--sec) 0;overflow:hidden;position:relative;isolation:isolate}
+.beyond::before{content:"";position:absolute;z-index:-1;width:min(90vw,700px);aspect-ratio:1;border-radius:50%;left:-22%;bottom:-38%;background:radial-gradient(circle,rgba(255,138,31,.55),rgba(255,138,31,0) 64%)}
+.beyond h2 em{color:var(--sun-2)}
+.bgrid{display:grid;gap:40px;margin-top:clamp(34px,5vw,64px)}
+.pile{position:relative;height:clamp(420px,112vw,620px);max-width:620px}
+.pol{position:absolute;background:#fff;padding:10px 10px 34px;border-radius:4px;box-shadow:0 24px 50px rgba(6,10,40,.38);transition:transform .35s cubic-bezier(.2,.7,.2,1);will-change:transform;cursor:pointer}
+.pol img{width:100%;height:100%;object-fit:cover;border-radius:2px}
+.pol.a{width:74%;aspect-ratio:16/10.4;left:0;top:0;--r:-4deg;transform:rotate(var(--r))}
+.pol.b{width:44%;aspect-ratio:3/4.2;right:0;top:26%;--r:5deg;transform:rotate(var(--r));z-index:2}
+.pol.c{width:62%;aspect-ratio:16/10.4;left:6%;bottom:0;--r:2.5deg;transform:rotate(var(--r))}
+.pol:hover,.pol.front{transform:rotate(0deg) scale(1.04);z-index:5}
+.lines{display:grid;gap:18px;align-content:center}
+.lines li{font-size:1.06rem;padding-left:18px;border-left:3px solid rgba(255,255,255,.7);max-width:52ch}
+.lines li:nth-child(2){border-color:var(--sun)}
+.lines li:nth-child(4){border-color:var(--sun)}
+@media (min-width:900px){.bgrid{grid-template-columns:1fr 1fr;gap:88px;align-items:center}.pile{height:560px}}
+
+/* contact */
+.contact{background:radial-gradient(110% 120% at 50% 120%,#1B2C7A 0%,var(--navy) 46%,var(--ink) 100%);padding:var(--sec) 0 0;position:relative;overflow:hidden;isolation:isolate}
+.contact>.wrap{padding-bottom:clamp(210px,50vw,400px)}
+.contact .sun2{position:absolute;width:min(92vw,740px);aspect-ratio:1;border-radius:50%;left:50%;bottom:0;translate:-50% 50%;background:radial-gradient(circle at 50% 30%,var(--sun-2),var(--sun) 60%,#F0600F);z-index:-1;box-shadow:0 0 140px 30px rgba(255,138,31,.25)}
+.contact h2{font-size:clamp(3.4rem,15vw,10rem);text-transform:uppercase;font-stretch:75%;font-weight:800;line-height:.84}
+.contact h2 em{text-transform:none;font-weight:400;color:var(--sun-2)}
+.contact .line{margin-top:20px;font-size:1.1rem;max-width:36ch}
+.mailrow{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.mail{font-family:var(--display);font-stretch:84%;font-weight:700;font-size:clamp(1.1rem,4.6vw,2.2rem);overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:8px;text-decoration-color:var(--sun);text-decoration-thickness:3px}
+.copy{min-height:44px;padding:8px 18px;border-radius:99px;border:2px solid var(--bone);font-weight:700;transition:background .2s,color .2s}
+.copy:hover{background:var(--bone);color:var(--paper-ink)}
+.li{display:inline-block;margin-top:18px;font-weight:600;text-underline-offset:5px}
+.foot{position:relative;z-index:2;background:var(--sun);color:var(--ink);font-weight:700;font-size:.84rem;padding:14px 0}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between}
+
+
+/* ===== v5 ===== */
+/* every photo opens larger: the button fills its figure */
+.zoom .zb{display:block;width:100%;height:100%;position:relative;cursor:zoom-in;border-radius:inherit;overflow:hidden}
+.zoom .zb img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.zoom .zb:hover img{transform:scale(1.04)}
+.zoom .zb::after{content:"";position:absolute;right:10px;top:10px;width:32px;height:32px;border-radius:50%;z-index:3;
+  background:var(--sun) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1230' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7'/%3E%3C/svg%3E") center/16px no-repeat;
+  opacity:0;transform:scale(.6);transition:opacity .25s,transform .25s}
+.zoom .zb:hover::after,.zoom .zb:focus-visible::after{opacity:1;transform:none}
+@media (hover:none){.zoom .zb::after{opacity:.92;transform:scale(.8)}}
+.zoom figcaption{pointer-events:none}
+/* the collage and the chapter photos keep their own captions over the image */
+.collage .zb,.cimg .zb{position:absolute;inset:0}
+
+/* project galleries */
+.media.gal{display:grid;gap:10px;border-radius:0;overflow:visible}
+.gal figure{border-radius:var(--r);overflow:hidden;background:#0d1433;aspect-ratio:4/3}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:38px 14px 12px;font-size:.78rem;line-height:1.3;background:linear-gradient(180deg,rgba(6,10,30,0),rgba(6,10,30,.84));color:#fff;z-index:2}
+.gal.two{grid-template-columns:1.6fr 1fr;align-items:stretch}
+.gal.two figure{aspect-ratio:auto;height:clamp(220px,52vw,300px)}
+.gal.two .m2 figcaption{font-size:.72rem;padding:30px 10px 10px}
+#bionorth .m1 img{object-position:50% 30%}
+#biospain .m1 img{object-position:50% 40%}
+#nura .m1 img{object-position:50% 20%}
+#bioinvestor .m2 img{object-position:50% 25%}
+#biodays .m2 img{object-position:50% 35%}
+@media (min-width:900px){
+  .gal figure{aspect-ratio:5/4}
+  .gal.two figure{height:clamp(320px,30vw,420px)}
+}
+
+/* chapter thumbs: two small extra photos under the main one */
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.thumbs .th{aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--bone-2)}
+.thumbs .th figcaption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.thumbs .zb::after{width:26px;height:26px;right:6px;top:6px;background-size:13px}
+.c-hood .zb img{object-position:50% 40%}
+.c-bioga .zb img{object-position:50% 30%}
+.c-allg .zb img{object-position:50% 40%}
+
+/* in parallel */
+.par{margin-top:clamp(48px,7vw,96px)}
+.parl{display:grid;gap:12px;margin-top:14px}
+.parl li{display:grid;gap:2px;padding:20px 22px;border-radius:var(--r);background:#fff;border:1px solid var(--pline);position:relative;overflow:hidden}
+.parl li::after{content:"";position:absolute;width:80px;aspect-ratio:1;border-radius:50%;right:-26px;top:-26px;background:var(--sun);opacity:.9}
+.parl li:nth-child(2)::after{background:var(--cobalt)}
+.parl .pw{font-family:var(--display);font-stretch:75%;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt)}
+.parl strong{font-family:var(--display);font-stretch:84%;font-size:1.7rem;line-height:1.05;letter-spacing:-.01em}
+.parl li>span:last-child{font-weight:600;color:#2B3254}
+@media (min-width:900px){.parl{grid-template-columns:1fr 1fr;gap:18px}.parl li{padding:28px 30px}}
+
+/* people trio, now with photos */
+.tcol .tm{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;margin-bottom:18px;background:var(--bone-2)}
+.tcol .tm figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 10px;font-size:.76rem;line-height:1.3;background:linear-gradient(180deg,rgba(6,10,30,0),rgba(6,10,30,.82));color:#fff;z-index:2}
+.tcard{background:var(--cobalt);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;position:relative;isolation:isolate}
+.tcard::before{content:"";position:absolute;width:62%;aspect-ratio:1;border-radius:50%;right:-14%;top:-22%;background:var(--sun);z-index:-1}
+.tcard::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.3) 1.6px,transparent 2px) 0 0/22px 22px;-webkit-mask-image:linear-gradient(200deg,transparent 30%,#000);mask-image:linear-gradient(200deg,transparent 30%,#000);z-index:-1}
+.tcard b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(4.2rem,18vw,6.4rem);line-height:.86;letter-spacing:-.04em}
+.tcard span{font-family:var(--display);font-stretch:75%;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.84rem}
+.tcol .tm.c-speak img,.tcol .tm img{object-position:50% 30%}
+
+/* credentials: one format for education, courses, distinctions and languages */
+.cred{position:relative;background:var(--navy);padding:var(--sec) 0;overflow:hidden;isolation:isolate}
+.cred::after{content:"";position:absolute;z-index:-1;width:min(110vw,900px);aspect-ratio:1;border-radius:50%;left:-34%;top:-20%;background:radial-gradient(circle,rgba(39,71,245,.45),rgba(39,71,245,0) 62%)}
+.cred h2 em{color:var(--sun-2)}
+.cblock{margin-top:clamp(40px,6vw,72px)}
+.ck{display:flex;align-items:center;gap:14px;font-family:var(--display);font-stretch:75%;font-weight:700;font-size:.86rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sun-2)}
+.ck::after{content:"";flex:1;height:1px;background:var(--line)}
+.ck.sm{margin-top:40px}
+.edl{margin-top:8px}
+.ed{display:grid;gap:4px;padding:22px 0;border-bottom:1px solid var(--line)}
+.ed .yr{font-family:var(--display);font-stretch:75%;font-weight:800;font-size:1.05rem;letter-spacing:.06em;color:var(--sun);font-variant-numeric:tabular-nums}
+.ed h4{margin:0;font-family:var(--display);font-stretch:84%;font-weight:700;font-size:clamp(1.35rem,4.4vw,1.9rem);line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+.ed .inst{opacity:.8}
+.ed .nt{justify-self:start;margin-top:8px;font-size:.86rem;font-weight:600;padding:6px 13px;border-radius:99px;background:rgba(255,138,31,.14);border:1px solid rgba(255,138,31,.5);color:var(--sun-2)}
+.cgrid{display:grid;gap:0 88px}
+.col,.dil{display:grid;gap:10px;margin-top:18px}
+.co,.di{display:grid;gap:3px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.co strong,.di strong{font-family:var(--display);font-stretch:84%;font-size:1.14rem;line-height:1.15}
+.co span,.di span{font-size:.9rem;opacity:.78}
+.di{grid-template-columns:auto 1fr;column-gap:14px;background:rgba(255,138,31,.08);border-color:rgba(255,138,31,.4)}
+.di i{grid-row:1/3;font-style:normal;color:var(--sun);font-size:1.4rem;line-height:1}
+.lgl{margin-top:8px}
+.lg{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.lg .ln{font-family:var(--serif);font-style:italic;font-size:clamp(1.9rem,6vw,2.5rem);line-height:1;letter-spacing:-.02em}
+.lg .lv{grid-column:1;font-size:.95rem;opacity:.85}
+.lg .lc{grid-column:2;grid-row:1/3;align-self:center;justify-self:end;text-align:right;font-family:var(--display);font-stretch:75%;font-weight:700;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;padding:6px 11px;border-radius:99px;border:1px solid var(--sky);color:var(--sky);max-width:20ch;line-height:1.25}
+@media (min-width:900px){
+  .ed{grid-template-columns:200px 1fr;column-gap:40px;padding:28px 0}
+  .ed .yr{grid-row:1/4;padding-top:.3em}
+  .cgrid{grid-template-columns:1fr 1fr}
+  .col{grid-template-columns:1fr 1fr}
+}
+
+/* contact, closing */
+.cgrid2{display:grid;gap:40px}
+.contact .sign{margin-top:26px;font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,5vw,2.4rem);color:var(--sun-2)}
+.ccard{align-self:end;background:rgba(11,18,48,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;gap:6px;justify-items:start}
+.ccard .cl{font-family:var(--display);font-stretch:75%;font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sun-2)}
+.ccard .cl+.mail{margin-bottom:6px}
+.ccard .copy{margin-bottom:18px}
+.ccard .li{margin-top:0;font-size:1.06rem}
+.foot a{text-decoration:none}
+@media (min-width:900px){.cgrid2{grid-template-columns:1.2fr 1fr;gap:72px;align-items:end}.ccard{padding:34px}}
+
+/* motion: everything below is extra; the page is complete without it */
+.js .acc:not(.open) .panel{grid-template-rows:0fr}
+.js .acc:not(.open) .pin{visibility:hidden}
+@media (prefers-reduced-motion:no-preference){
+  .name .l{animation:rise .95s cubic-bezier(.16,.84,.24,1) both}
+  .name .row:nth-child(2) .l{animation-delay:.09s}
+  .name .row:nth-child(3) .l{animation-delay:.18s}
+  .sun{animation:sunrise 1.5s cubic-bezier(.16,.84,.24,1) both}
+  .cut{animation:up 1.1s .22s cubic-bezier(.16,.84,.24,1) both}
+  .hero-foot{animation:fade .9s .6s both}
+  .badge svg{animation:spin 22s linear infinite}
+  .marq .track{animation:marq 26s linear infinite}
+  .marq.places .track{animation-duration:34s;animation-direction:reverse}
+  .ribbon .track{animation:marq 80s linear infinite}
+  .ribbon:hover .track{animation-play-state:paused}
+  .panel{transition:grid-template-rows .55s cubic-bezier(.2,.7,.2,1)}
+  .pin{transition:visibility 0s .55s}
+  .acc.open .pin{transition:visibility 0s 0s}
+  .acc.open .pg>*{animation:panelin .6s .08s cubic-bezier(.16,.84,.24,1) both}
+  .acc.open .pg>*+*{animation-delay:.16s}
+  .js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.16,.84,.24,1);transition-delay:calc(var(--i,0)*70ms)}
+  .js .rv.in{opacity:1;transform:none}
+  .js .collage .rv{clip-path:inset(0 0 100% 0 round 16px);opacity:1;transform:none;transition:clip-path 1.1s cubic-bezier(.16,.84,.24,1)}
+  .js .collage .c2.rv{transition-delay:.12s}
+  .js .collage .c3.rv{transition-delay:.24s}
+  .js .collage .rv.in{clip-path:inset(0 0 0 0 round 16px)}
+  .js .flow.rv .steps li{opacity:0;transform:translateX(-14px);transition:opacity .5s ease,transform .5s cubic-bezier(.16,.84,.24,1);transition-delay:calc(var(--i)*140ms + 200ms)}
+  .js .flow.rv.in .steps li{opacity:1;transform:none}
+  @supports (animation-timeline:view()){
+    .progress{animation:grow linear both;animation-timeline:scroll(root)}
+    .thesis figure img{animation:par linear both;animation-timeline:view()}
+    .contact .sun2{animation:sun2 linear both;animation-timeline:view();animation-range:entry 20% cover 60%}
+    .now .glow{animation:glow linear both;animation-timeline:view()}
+  }
+}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+@keyframes sunrise{from{transform:translateY(46%) scale(.86);opacity:.2}to{transform:none;opacity:1}}
+@keyframes up{from{transform:translateY(8%);opacity:0}to{transform:none;opacity:1}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes par{from{transform:translateY(-10%)}to{transform:translateY(0)}}
+@keyframes sun2{from{transform:translateY(42%)}to{transform:none}}
+@keyframes glow{from{transform:translateY(-18%)}to{transform:translateY(24%)}}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(10px)}to{opacity:1;transform:none}}
+@keyframes panelin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ribbon{overflow-x:auto}}
+@media print{.top,.progress,.ctrl,.badge,dialog{display:none}.rail{flex-wrap:wrap;overflow:visible}body{background:#fff}}
+.collage figcaption,.cimg figcaption{z-index:2}
+.ccard .mail{font-size:clamp(1.05rem,4vw,1.65rem);text-underline-offset:6px}
+.tcol .tcard{background:var(--cobalt)}
+.lg .lc{border-radius:10px;max-width:22ch;padding:6px 10px}
+
+/* ===== v5.1 polish ===== */
+::selection{background:var(--sun);color:var(--ink)}
+html{scrollbar-color:var(--sun) var(--ink);scrollbar-width:thin}
+p{text-wrap:pretty}
+body{font-feature-settings:"ss01","kern";-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+
+/* header: reads the tone of the section below it */
+.top{transition:background .35s ease,color .35s ease,border-color .35s ease}
+.top.light{background:rgba(243,238,228,.86);color:var(--paper-ink);border-bottom-color:var(--pline)}
+.top.light .pill{background:var(--paper-ink);color:var(--bone)}
+.top.light .pill:hover{background:var(--cobalt)}
+.top nav a{position:relative}
+.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--sun);transform:scaleX(0);transform-origin:0 50%;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.top nav a.on{opacity:1}
+.top nav a.on::after{transform:scaleX(1)}
+.top nav a:hover{text-decoration:none}
+.top nav a:hover::after{transform:scaleX(1)}
+
+/* sections stack like sheets with rounded tops */
+.sheet{position:relative;z-index:1;border-radius:clamp(24px,4vw,44px) clamp(24px,4vw,44px) 0 0;margin-top:calc(clamp(24px,4vw,44px)*-1)}
+.now{padding-bottom:calc(var(--sec) + 44px)}
+.people,.path{padding-bottom:calc(var(--sec) + 44px)}
+.work,.cred{padding-bottom:calc(var(--sec) + 44px)}
+.people{box-shadow:0 -1px 0 rgba(255,255,255,.04)}
+.work,.cred,.beyond{box-shadow:0 -18px 40px rgba(6,10,30,.18)}
+
+/* big outline section number behind each header */
+.sh{position:relative}
+.sh::before{content:attr(data-n);position:absolute;right:-.04em;top:-.38em;font-family:var(--display);font-stretch:75%;font-weight:800;font-size:clamp(7rem,22vw,17rem);line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px currentColor;opacity:.13;pointer-events:none;z-index:0}
+.sh>*{position:relative;z-index:1}
+@media (max-width:899px){.sh::before{top:-.18em;font-size:clamp(6rem,30vw,9rem)}}
+
+/* thesis: a notch smaller so the whole sentence fits beside the photo */
+@media (min-width:900px){.big{font-size:clamp(2.2rem,3.9vw,3.7rem)}}
+
+/* hero scroll cue */
+.cue{position:absolute;z-index:4;right:var(--gut);bottom:28px;display:none;align-items:center;gap:12px;text-decoration:none;font-family:var(--display);font-stretch:75%;font-weight:700;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase}
+.cue i{width:1.5px;height:54px;background:linear-gradient(var(--bone),rgba(243,238,228,0));position:relative;overflow:hidden;display:block}
+.cue i::after{content:"";position:absolute;left:0;top:-30%;width:100%;height:30%;background:var(--sun)}
+@media (min-width:900px){.cue{display:flex}}
+
+/* work: a bigger photo column, and a photo that follows the pointer on collapsed rows */
+@media (min-width:900px){.pg{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
+.acc h3 button{position:relative}
+.acc h3 button::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--sun);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.acc h3 button:hover::before,.acc.open h3 button::before{transform:scaleX(1)}
+.peek{position:fixed;left:0;top:0;z-index:40;width:260px;aspect-ratio:4/3;border-radius:14px;overflow:hidden;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.7) rotate(-4deg);transition:opacity .25s ease,transform .35s cubic-bezier(.2,.7,.2,1);box-shadow:0 30px 60px rgba(4,8,30,.5)}
+.peek img{width:100%;height:100%;object-fit:cover}
+.peek.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}
+
+/* mentoring card spacing */
+.tcard{gap:2px}
+.tcard b{line-height:.95;padding-bottom:.08em}
+
+/* credentials: label column on wide screens */
+@media (min-width:1100px){
+  .cred .cblock{display:grid;grid-template-columns:200px 1fr;gap:0 40px;align-items:start}
+  .cred .cblock>.ck{grid-column:1;flex-direction:column;align-items:flex-start;gap:12px;position:sticky;top:96px}
+  .cred .cblock>.ck::after{width:40px;flex:none}
+  .cred .cblock>.ck.sm{margin-top:40px}
+  .cred .cgrid{grid-template-columns:1fr;gap:0}
+  .cred .cblock>ul,.cred .cblock>ol{grid-column:2}
+  .cred .cblock>.ck.sm{grid-column:1}
+  .cred .lgl{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+  .cred .col{grid-template-columns:repeat(3,1fr)}
+  .cred .dil{grid-template-columns:1fr 1fr}
+}
+
+/* photo reveal: a soft wipe and settle when each photo enters */
+@media (prefers-reduced-motion:no-preference){
+  .js .rvp{clip-path:inset(12% 0 12% 0 round 16px);opacity:.001;transition:clip-path 1s cubic-bezier(.16,.84,.24,1),opacity .6s ease}
+  .js .rvp img{transform:scale(1.12);transition:transform 1.4s cubic-bezier(.16,.84,.24,1)}
+  .js .rvp.in{clip-path:inset(0 0 0 0 round 16px);opacity:1}
+  .js .rvp.in img{transform:none}
+  .js .rvp.in .zb:hover img{transform:scale(1.04)}
+  .cue i::after{animation:cue 2.2s cubic-bezier(.6,0,.4,1) infinite}
+  .js .sh::before{transform:translateY(30px);opacity:0;transition:transform 1.2s cubic-bezier(.16,.84,.24,1),opacity 1.2s}
+  .js .sh.in::before{transform:none;opacity:.13}
+}
+@keyframes cue{0%{top:-30%}100%{top:110%}}
+@media (hover:none){.peek{display:none}}
+.sh::before{-webkit-text-stroke:1.5px var(--sk,var(--bone))}
+.people,.path{--sk:var(--paper-ink)}
+.beyond{--sk:#fff}
+.lg{grid-template-columns:1fr}
+.lg .lc{grid-column:1;grid-row:auto;justify-self:start;text-align:left;max-width:none;margin-top:8px}
+@media (min-width:1100px){.cred .ed{grid-template-columns:150px 1fr;column-gap:28px}}
+.lg{align-content:start}
+.top.light{background:rgba(243,238,228,.97)}
+@media (max-width:699px){.sh::before{display:none}.ccard .li{font-size:.92rem;white-space:nowrap}}
+
+/* ===== v5.2 ===== */
+/* mobile menu: full screen, big type */
+.mbtn{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 4px 0 14px;font-family:var(--display);font-stretch:75%;font-weight:700;font-size:.86rem;letter-spacing:.16em;text-transform:uppercase}
+.mbtn i{width:22px;height:10px;position:relative;display:block}
+.mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0;right:0;height:2px;background:currentColor;transition:transform .35s cubic-bezier(.2,.7,.2,1),top .35s}
+.mbtn i::before{top:0}.mbtn i::after{top:8px}
+.mbtn[aria-expanded="true"] i::before{top:4px;transform:rotate(45deg)}
+.mbtn[aria-expanded="true"] i::after{top:4px;transform:rotate(-45deg)}
+.top .pill{margin-left:auto}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--ink);padding:96px var(--gut) 32px;display:flex;flex-direction:column;justify-content:space-between;overflow:auto}
+.mnav[hidden]{display:none}
+.mnav::before{content:"";position:absolute;width:120vw;aspect-ratio:1;border-radius:50%;right:-70vw;bottom:-60vw;background:radial-gradient(circle,rgba(255,138,31,.5),rgba(255,138,31,0) 62%);z-index:-1;pointer-events:none}
+.mnav{isolation:isolate}
+.mnav ol{display:grid;gap:4px}
+.mnav a{display:flex;align-items:baseline;gap:14px;text-decoration:none;font-family:var(--display);font-stretch:78%;font-weight:800;font-size:clamp(2.4rem,11vw,3.6rem);line-height:1.04;letter-spacing:-.02em;text-transform:uppercase;padding:4px 0}
+.mnav a b{font-size:.8rem;letter-spacing:.14em;color:var(--sun);font-weight:700;transform:translateY(-1.4em)}
+.mnav li:nth-child(even) a{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;color:var(--sun-2)}
+.mnav .mfoot{margin-top:32px;font-weight:600;opacity:.8}
+body.menu{overflow:hidden}
+body.menu .top{background:var(--ink);color:var(--bone);border-bottom-color:transparent}
+body.menu .top .pill{visibility:hidden}
+@media (min-width:900px){.mbtn,.mnav{display:none!important}.top .pill{margin-left:0}}
+@media (prefers-reduced-motion:no-preference){
+  .mnav:not([hidden]) li{animation:panelin .55s cubic-bezier(.16,.84,.24,1) both;animation-delay:calc(var(--i,0)*50ms)}
+}
+
+/* the name breathes on hover: Bricolage stretches, Fraunces gets heavier (both are variable fonts) */
+.name{pointer-events:auto}
+.name .l{transition:font-stretch .6s cubic-bezier(.2,.7,.2,1),font-weight .6s cubic-bezier(.2,.7,.2,1),letter-spacing .6s}
+@media (hover:hover){
+  .name .row:hover .l{font-stretch:100%;letter-spacing:-.035em}
+  .name .row:nth-child(2):hover .l{font-weight:700;font-stretch:normal}
+}
+
+/* section titles rise word by word */
+.h2w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .06em .14em 0;margin:0 -.06em -.14em 0}
+.h2w>span{display:inline-block}
+@media (prefers-reduced-motion:no-preference){
+  .js .h2w>span{transform:translateY(110%);transition:transform .9s cubic-bezier(.16,.84,.24,1);transition-delay:calc(var(--w,0)*60ms + 80ms)}
+  .js .sh.in .h2w>span,.js .contact.in .h2w>span{transform:none}
+}
+
+/* path: a timeline thread across the top of the rail */
+.chap{padding-top:34px}
+.chap::before{content:"";position:absolute;left:0;top:9px;width:calc(100% + 24px);height:2px;background:var(--pline)}
+.chap:last-child::before{width:100%;background:linear-gradient(90deg,var(--pline),var(--sun))}
+.chap>.cn{top:46px}
+.chap::after{content:"";position:absolute;left:0;top:3px;width:14px;height:14px;border-radius:50%;background:var(--bone);border:2.5px solid var(--cobalt)}
+.chap.cur::after{background:var(--sun);border-color:var(--sun);box-shadow:0 0 0 6px rgba(255,138,31,.25)}
+
+/* custom cursor (mouse only): a sun dot that grows and labels what you can do */
+.cursor{display:none}
+@media (hover:hover) and (pointer:fine){
+  .cursor{display:block;position:fixed;left:0;top:0;z-index:80;pointer-events:none;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--sun);mix-blend-mode:normal;transition:width .3s cubic-bezier(.2,.7,.2,1),height .3s cubic-bezier(.2,.7,.2,1),margin .3s cubic-bezier(.2,.7,.2,1),opacity .2s,background .3s;opacity:0}
+  .cursor.on{opacity:1}
+  .cursor span{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--display);font-stretch:75%;font-weight:800;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);opacity:0;transition:opacity .2s}
+  .cursor.big{width:78px;height:78px;margin:-39px 0 0 -39px}
+  .cursor.big span{opacity:1}
+  .cursor.link{width:34px;height:34px;margin:-17px 0 0 -17px;background:rgba(255,138,31,.35)}
+  .js.hascur .zoom .zb{cursor:none}
+}
+
+/* magnetic buttons */
+.mag{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.people .sh.in::before,.path .sh.in::before{opacity:.09}
+
+/* ===== v5.3: accessibility, reading size, path alignment ===== */
+.skip{position:fixed;left:12px;top:-60px;z-index:90;background:var(--sun);color:var(--ink);font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
+.zoom .zb:focus-visible{outline:3px solid var(--sun);outline-offset:-3px}
+.rail:focus-visible{outline:3px solid var(--cobalt);outline-offset:-3px}
+/* contrast on light sections: orange text gets a darker tone that passes AA */
+.people .kick b,.path .kick b,.marq.places{--sunText:#A9470A}
+.people .kick b,.path .kick b{color:#A9470A}
+.people .num i,.people .num .pre{color:#D45A00}
+.chap.cur .when{color:#9E4208}
+.chap.cur::after{background:#D45A00;border-color:#D45A00}
+/* a touch larger reading size on wide screens */
+@media (min-width:1100px){
+  .sh .lead{font-size:1.14rem;line-height:1.55}
+  .ctext .context,.ctext .mine{font-size:1.04rem}
+  .stat p,.trio p,.chap .note{font-size:1rem}
+}
+/* path: the extra photos sit as a small overlapping stack on the main one, so every chapter's text starts at the same height */
+.chap{container-type:inline-size}
+.chap .thumbs{position:absolute;z-index:3;right:-6px;top:calc(34px + 125cqw - 74px);width:58%;margin:0;gap:6px}
+.chap .thumbs .th{border:3px solid var(--bone);box-shadow:0 14px 30px rgba(6,10,30,.35);border-radius:10px}
+.chap .thumbs .th:first-child{transform:rotate(-4deg) translateY(6px)}
+.chap .thumbs .th:last-child{transform:rotate(3deg)}
+.chap:has(.thumbs) .when{margin-top:34px}
+@supports not (width:1cqw){.chap .thumbs{position:static;width:auto;margin-top:8px}.chap:has(.thumbs) .when{margin-top:16px}}
+/* keep chapter numbers above the photo stack */
+.chap .cn{z-index:4}
+.chap .thumbs{top:auto;bottom:auto;top:calc(34px + 125cqw - 74px - 125cqw + 60px);width:52%}
+.chap:has(.thumbs) .when{margin-top:16px}
+.chap .thumbs .th:first-child{transform:rotate(-4deg)}
+.chap .thumbs .th:last-child{transform:rotate(3deg) translateY(10px)}
+
+/* ===== v5.4 ===== */
+/* BioTrack: where it stands, words allowed in the big slot */
+.fnum.w{font-size:clamp(2.6rem,9vw,4.4rem);line-height:.9;color:var(--sun-2)}
+/* also on the record */
+.also{margin-top:clamp(44px,6vw,72px)}
+.also ul{margin-top:16px;display:grid;gap:0;border-top:1px solid var(--line)}
+.also li{position:relative;padding:14px 0 14px 30px;border-bottom:1px solid var(--line);max-width:none;font-size:1rem;line-height:1.45}
+.also li::before{content:"";position:absolute;left:4px;top:1.25em;width:10px;height:10px;border-radius:50%;border:2px solid var(--sun)}
+@media (min-width:900px){.also{display:grid;grid-template-columns:220px 1fr;gap:40px;align-items:start}.also ul{margin-top:0;grid-template-columns:1fr 1fr;column-gap:40px}}
+/* beyond: four polaroids */
+.pol.a{width:46%;aspect-ratio:4/5.2;left:0;top:2%;--r:-5deg}
+.pol.b{width:58%;aspect-ratio:16/11.5;right:0;left:auto;top:0;--r:3deg;z-index:1}
+.pol.c{width:44%;aspect-ratio:4/5;right:4%;left:auto;top:auto;bottom:0;--r:4deg;z-index:3}
+.pol.d{width:40%;aspect-ratio:4/4.4;left:12%;bottom:3%;top:auto;--r:-2deg;z-index:2}
+.pol.a img{object-position:62% 40%}
+.pol.c img{object-position:40% 30%}
+.pol.d img{object-position:50% 25%}
+.pile{height:clamp(520px,140vw,700px)}
+@media (min-width:900px){.pile{height:640px}}
+/* hero: the new cut-out has soft edges, so it can sit a little larger on phones */
+@media (max-width:899px){.cut{height:min(68%,600px)}}
+@media (max-width:899px){.cut{height:min(63%,560px)}}
+.pile{height:clamp(440px,118vw,700px)}
+@media (min-width:900px){.pile{height:600px}}
+@media (max-width:899px){.pile{height:104vw}}
+
+/* ===== v5.5 ===== */
+/* credentials: courses as rows, the same format as education and languages; distinctions stay highlighted */
+.co{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:14px 0}
+.col{gap:0;border-top:1px solid var(--line)}
+.co strong{font-size:1.08rem}
+@media (min-width:1100px){.cred .col{grid-template-columns:repeat(3,1fr);column-gap:32px}}
+/* projects: the one-line summary also shows on phones, under the title */
+@media (max-width:899px){
+  .acc h3 button{grid-template-columns:auto 1fr auto;grid-template-areas:"n t pm" ". tz ."}
+  .acc .n{grid-area:n}.acc .t{grid-area:t}.acc .pm{grid-area:pm}
+  .acc .tease{display:block;grid-area:tz;text-align:left;white-space:normal;font-size:1.05rem;margin-top:2px}
+}
+/* phones: tighter gaps where two sheets meet */
+@media (max-width:899px){
+  .now,.people,.path,.work,.cred{padding-bottom:calc(var(--sec) + 20px)}
+  .par{margin-top:40px}
+}
+
+/* v5.6 contact, rebuilt */
+.contact{padding-top:var(--sec)}
+.contact>.wrap{padding-bottom:clamp(150px,28vw,300px)}
+.contact .sun2{width:clamp(540px,132vw,1000px)}
+.contact .sh{position:relative;z-index:1}
+.contact .sh .lead{color:var(--bone)}
+.cgrid3{display:grid;gap:44px;margin-top:clamp(40px,6vw,72px);position:relative;z-index:1}
+.topics h3{margin-bottom:14px}
+.topics ol{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.topics li{border-top:1px solid var(--line)}
+.topics a{display:grid;grid-template-columns:2.6em 1fr auto;gap:12px;align-items:baseline;padding:18px 4px;text-decoration:none;transition:background .3s,padding .3s}
+.topics .tn{font-family:var(--display);font-stretch:75%;font-weight:700;font-size:.9rem;letter-spacing:.08em;color:var(--sun-2)}
+.topics p{margin:0;color:rgba(243,238,228,.72);font-size:1rem;line-height:1.45}
+.topics strong{display:block;color:var(--bone);font-family:var(--display);font-stretch:84%;font-weight:700;font-size:clamp(1.12rem,2.4vw,1.4rem);line-height:1.2;margin-bottom:2px}
+.topics .ar{font-weight:700;color:var(--sun);opacity:0;transform:translate(-6px,6px);transition:opacity .25s,transform .25s}
+.topics a:hover,.topics a:focus-visible{background:rgba(255,198,112,.06);padding-left:12px}
+.topics a:hover .ar,.topics a:focus-visible .ar{opacity:1;transform:none}
+.topics a:hover strong{color:var(--sun-2)}
+.ccard{align-self:start;gap:8px}
+.ccard .crow{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 20px}
+.ccard .copy{margin:0}
+.mailbtn{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border-radius:99px;background:var(--sun);color:var(--ink);font-weight:700;text-decoration:none;border:2px solid var(--sun);transition:background .2s,border-color .2s}
+.mailbtn:hover{background:var(--sun-2);border-color:var(--sun-2)}
+.cmeta{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);display:grid;gap:6px;width:100%;font-size:.94rem;color:rgba(243,238,228,.8)}
+.cmeta p{margin:0;display:flex;align-items:center;gap:10px}
+.cmeta .dot{width:9px;height:9px;border-radius:50%;background:#5BD48A;box-shadow:0 0 0 0 rgba(91,212,138,.6);animation:pulse 2.4s infinite}
+.cmeta b{font-family:var(--display);font-stretch:84%;font-weight:700;color:var(--bone);font-variant-numeric:tabular-nums}
+.clock{display:none!important}.tz .clock{display:flex!important}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(91,212,138,.55)}70%{box-shadow:0 0 0 10px rgba(91,212,138,0)}100%{box-shadow:0 0 0 0 rgba(91,212,138,0)}}
+.foot{padding:clamp(26px,4vw,46px) 0 clamp(16px,2vw,22px);font-size:.84rem;font-weight:700}
+.foot .wrap{display:block}
+.bigsign{margin:0;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(3.1rem,13.5vw,10rem);line-height:.92;letter-spacing:-.02em;color:var(--ink);text-align:center}
+.fmeta{margin-top:clamp(18px,3vw,30px);padding-top:12px;border-top:1.5px solid rgba(11,18,48,.28);display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:space-between}
+.fmeta a{text-decoration:underline;text-underline-offset:4px}
+@media (min-width:900px){.cgrid3{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px}.ccard{position:sticky;top:96px;padding:34px}}
+@media (max-width:699px){.topics a{grid-template-columns:2.2em 1fr;padding:16px 2px}.topics .ar{display:none}.fmeta{justify-content:center;text-align:center}}
+@media (prefers-reduced-motion:reduce){.cmeta .dot{animation:none}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.contact{view-timeline-name:--ct}.js .contact .sun2{animation:sun2 linear both;animation-timeline:--ct;animation-range:entry 30% entry 100%}}}
+@media (max-width:520px){.ccard .crow{display:grid;grid-template-columns:1fr 1fr;width:100%}.ccard .crow>*{justify-content:center;text-align:center;padding:8px 10px;font-size:.94rem}}
+/* v5.7 hero: one typeface for the whole name */
+.name{font-size:clamp(3.6rem,17.6vw,7rem);line-height:.86;letter-spacing:-.025em}
+.name .row:nth-child(2){margin-block:0;overflow:hidden}
+.name .row:nth-child(2) .l{font-family:var(--display);font-style:normal;font-weight:800;text-transform:uppercase;letter-spacing:-.025em;color:var(--bone);font-size:1em;line-height:.86;padding-bottom:0}
+.name .pt{display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--sun);margin-left:.05em;vertical-align:baseline;box-shadow:0 0 30px rgba(255,138,31,.6)}
+@media (hover:hover) and (pointer:fine){.name .row:nth-child(2):hover .l{font-weight:800;font-stretch:100%}}
+@media (min-width:900px){.name{font-size:clamp(6rem,11.4vw,11.6rem)}}
+/* v5.7 how I work */
+.howl{margin-top:24px;max-width:44ch}
+.howl ol{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:7px;counter-reset:hw}
+.howl li{display:grid;grid-template-columns:2.3em 1fr;align-items:baseline;font-size:1.04rem;line-height:1.35}
+.howl li::before{counter-increment:hw;content:counter(hw,decimal-leading-zero);font-family:var(--display);font-stretch:75%;font-weight:800;font-size:.84rem;letter-spacing:.06em;color:var(--sun)}
+/* v5.7 photos: keep the speaker in frame */
+.c1 img{object-position:30% 55%}
+/* v5.7 in parallel: a second track under the path, same markers as the rail */
+.parn{margin-top:6px;color:#2B3254;font-weight:500}
+.parl{gap:30px;margin-top:26px}
+.parl li{background:none;border:0;border-top:2px dashed rgba(39,71,245,.45);border-radius:0;padding:20px 0 0;overflow:visible;grid-template-columns:1fr}
+.parl li::after{width:14px;height:14px;aspect-ratio:auto;right:auto;left:0;top:-8px;opacity:1;border:3px solid var(--bone);box-shadow:0 0 0 2px var(--sun)}
+.parl li:nth-child(2)::after{background:var(--cobalt);box-shadow:0 0 0 2px var(--cobalt)}
+.parl strong{font-size:clamp(1.7rem,4.4vw,2.3rem)}
+@media (min-width:900px){.parl li{padding:24px 0 0}}
+@media (min-width:900px){
+  .thesis figure{height:auto;min-height:clamp(620px,56vw,860px)}
+  .thesis figure img{position:absolute;inset:0;height:100%}
+  .thesis .big{font-size:clamp(2.4rem,3.9vw,3.7rem);max-width:15ch}
+  .thesis .txt{padding:56px var(--gut)}
+}
+/* v5.8 shorter page: folds for the long lists */
+.fold summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;min-height:48px;padding:6px 0;border-bottom:1px solid var(--line)}
+.fold summary::-webkit-details-marker{display:none}
+.fold .fc{font-family:var(--display);font-stretch:75%;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:99px;border:1px solid currentColor;opacity:.75}
+.fold summary i{margin-left:auto;width:34px;height:34px;border-radius:50%;background:var(--sun);position:relative;flex:none;transition:transform .3s}
+.fold summary i::before,.fold summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--ink);translate:-50% -50%}
+.fold summary i::after{rotate:90deg;transition:rotate .3s}
+.fold[open] summary i::after{rotate:0deg}
+.fold summary:hover i{transform:scale(1.08)}
+.fold summary:focus-visible{outline:3px solid var(--sun);outline-offset:4px}
+.also.fold{display:block;margin-top:clamp(40px,5vw,64px)}
+.also.fold ul{margin-top:0;border-top:0}
+@media (min-width:900px){.also.fold ul{grid-template-columns:1fr 1fr;column-gap:40px}}
+.cfold summary{border-bottom:0}
+.cfold summary .ck{margin:0}
+.cfold .col{margin-top:10px}
+@media (min-width:900px){.facts{grid-template-columns:1fr 1fr}.facts li{padding:24px 26px}}
+@media (prefers-reduced-motion:reduce){.fold summary i,.fold summary i::after{transition:none}}
+.cfold summary{border-bottom:1px solid var(--line)}
+.cfold .ft{font-weight:600;opacity:.85}
+@media (min-width:900px){.cred .cblock>details{grid-column:2}}
+/* v5.8 micro-typography: legible captions, no orphans, real tap targets */
+p,li,dd,figcaption,.lead{text-wrap:pretty;hyphens:manual}
+h1,h2,h3,h4,.big,.acc .t,.ed h4,.chap h3{text-wrap:balance}
+.collage figcaption,.media figcaption,.cimg figcaption,.gal figcaption,.tcol .tm figcaption{font-size:.8125rem;line-height:1.42;letter-spacing:.005em;padding-bottom:13px}
+.gal.two .m2 figcaption{font-size:.78rem}
+.lab,.acc .t small{font-size:.8rem}
+.roles li{line-height:1.42}
+.src,.li,.fmeta a{min-height:44px;margin-top:10px}
+.mono{min-height:44px}
+.top nav a{min-height:44px;display:inline-flex;align-items:center;padding:0}
+.ccard .mail{display:inline-block;padding-block:6px}
+.fmeta{align-items:center}
+.cap{font-size:.84rem;line-height:1.45}
+.lg .lc{font-size:.78rem}
+.ccard .mail{padding-block:9px}
+/* v5.8 credentials: notes as tags that wrap well, languages in two columns everywhere */
+.ed .nt{border-radius:12px;line-height:1.4;padding:7px 12px}
+.cred .lgl{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(18px,5vw,56px)}
+@media (max-width:699px){
+  .lg{padding:14px 0}
+  .lg .ln{font-size:1.75rem}
+  .lg .lc{font-size:.7rem;letter-spacing:.06em;padding:4px 8px;max-width:none;justify-self:start;text-align:left}
+  .collage .c2 figcaption,.collage .c3 figcaption{font-size:.75rem;padding:28px 10px 9px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+}
+@media (min-width:900px){.thesis .big{max-width:18ch}}
+.path .h3k,.people .h3k,[data-tone="light"] .h3k{color:#A9470A}
+/* v5.9 hero line: role, three focus tags, then GalBiotec and place */
+.hero-foot .role{font-weight:600;max-width:40ch;line-height:1.35}
+.focus{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 8px}
+.focus li{font-size:.84rem;font-weight:600;line-height:1.2;padding:6px 11px;border-radius:99px;border:1px solid rgba(243,238,228,.38);color:var(--bone);background:rgba(11,18,48,.35)}
+.hero-foot .loc{margin-top:12px}
+@media (min-width:900px){.focus li{font-size:.9rem;padding:7px 13px}}
+.hero-foot .role span{display:block}
+.wfold{margin-top:8px}
+.wfold summary{padding:14px 0}
+.wfold[open] summary{margin-bottom:4px}
+/* v6.2: v6.1 restraint kept for the hero tags (plain text); the rest restored as Pablo chose, toned down */
+.hero-foot .focus{display:block;margin-top:10px;font-size:.98rem;font-weight:500;color:rgba(243,238,228,.82);letter-spacing:.005em}
+.sh::before{opacity:.55}
+/* v6.3 photo round */
+.thesis figure img{object-position:97% 45%}
+@media (min-width:900px){.thesis figure img{object-position:70% 40%}}
+.pol .pc{position:absolute;left:12px;right:12px;bottom:7px;font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:.86rem;line-height:1.2;color:#2a2f45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.005em}
+.pol.a img{object-position:50% 30%}
+.pol.b img{object-position:40% 45%}
+.pol.c img{object-position:50% 45%}
+.pol.d img{object-position:35% 50%}
+@media (max-width:520px){.pol .pc{font-size:.72rem;bottom:8px}}
+/* v6.4 five polaroids */
+.pile{height:clamp(560px,150vw,760px)}
+@media (min-width:900px){.pile{height:640px}}
+.pol{padding:9px 9px 32px}
+.pol.a{width:40%;aspect-ratio:3/4.2;left:0;right:auto;top:2%;bottom:auto;--r:-5deg;z-index:2}
+.pol.b{width:56%;aspect-ratio:16/11;right:0;left:auto;top:0;bottom:auto;--r:3deg;z-index:1}
+.pol.c{width:35%;aspect-ratio:3/4;right:2%;left:auto;bottom:0;top:auto;--r:5deg;z-index:3}
+.pol.d{width:40%;aspect-ratio:1/1;left:3%;right:auto;bottom:0;top:auto;--r:-2.5deg;z-index:2}
+.pol.e{width:42%;aspect-ratio:16/12;left:33%;right:auto;top:37%;bottom:auto;--r:-4deg;z-index:4}
+.pol.a img{object-position:50% 40%}
+.pol.b img{object-position:45% 40%}
+.pol.c img{object-position:50% 55%}
+.pol.d img{object-position:45% 50%}
+.pol.e img{object-position:50% 45%}
+@media (max-width:899px){.pile{height:150vw;max-height:760px}}
+@media (max-width:899px){
+ .pile{height:132vw;max-height:700px}
+ .pol{padding:7px 7px 30px}
+ .pol .pc{white-space:normal;overflow:visible;font-size:.7rem;line-height:1.1;left:9px;right:9px;bottom:6px}
+ .pol.a{width:45%;top:0}
+ .pol.b{width:53%;top:3%}
+ .pol.c{width:41%;bottom:0}
+ .pol.d{width:46%;bottom:2%}
+ .pol.e{width:50%;left:26%;top:35%}
+}
+@media (max-width:899px){
+ .pile{height:150vw;max-height:780px}
+ .pol.a{width:46%;left:0;top:0}
+ .pol.b{width:50%;right:0;top:2%}
+ .pol.e{width:50%;left:auto;right:1%;top:31%;--r:3deg}
+ .pol.d{width:46%;left:1%;top:47%;bottom:auto;--r:-3deg}
+ .pol.c{width:44%;right:2%;bottom:0;--r:4deg}
+}
+/* v6.5 Off duty: six facts */
+.blead{font-family:var(--serif);font-style:italic;font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.3;color:rgba(255,255,255,.92);max-width:30ch;margin-top:clamp(14px,2vw,22px)}
+.six{display:grid;grid-template-columns:1fr;gap:clamp(46px,7vw,64px);margin-top:clamp(36px,5vw,64px);counter-reset:f}
+.fct{position:relative;display:grid;grid-template-columns:44% 1fr;gap:18px 22px;align-items:start}
+.fct:nth-child(even){grid-template-columns:1fr 44%}
+.fct:nth-child(even) .pol2{order:2;--r:3.5deg}
+.fct:nth-child(even) .fn,.fct:nth-child(even) h3,.fct:nth-child(even) p:not(.fn){grid-column:1}
+.fct .pol2{grid-row:1 / span 3;margin:0;background:#fff;padding:8px 8px 34px;box-shadow:0 14px 34px rgba(6,10,30,.35);transform:rotate(var(--r,-3deg));transition:transform .5s cubic-bezier(.2,.7,.2,1);position:relative}
+.fct .pol2 img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.fct .pol2 figcaption{position:absolute;left:10px;right:10px;bottom:8px;font-family:var(--serif);font-style:italic;font-size:.8rem;line-height:1.15;color:#2a2f45}
+.fct:hover .pol2{transform:rotate(0deg) scale(1.02)}
+.fct .fn{font-family:var(--display,inherit);font-weight:800;font-size:.78rem;letter-spacing:.14em;color:var(--sun-2);margin:4px 0 0}
+.fct h3{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.35rem,4.6vw,1.9rem);line-height:1.08;letter-spacing:-.01em;margin:0;color:#fff;text-wrap:balance}
+.fct p:not(.fn){margin:0;font-size:.98rem;line-height:1.5;color:rgba(255,255,255,.86);max-width:36ch}
+.fct:nth-child(1) .pol2 img{object-position:50% 40%}
+.fct:nth-child(2) .pol2 img{object-position:50% 50%}
+.fct:nth-child(4) .pol2 img{object-position:40% 40%}
+.fct:nth-child(5) .pol2 img{object-position:50% 40%}
+.fct:nth-child(6) .pol2 img{object-position:38% 50%}
+@media (min-width:900px){
+ .six{grid-template-columns:repeat(3,1fr);gap:72px 48px}
+ .fct,.fct:nth-child(even){grid-template-columns:1fr;gap:0}
+ .fct .pol2,.fct:nth-child(even) .pol2{grid-row:auto;order:0;margin-bottom:26px;width:82%}
+ .fct:nth-child(even) .fn,.fct:nth-child(even) h3,.fct:nth-child(even) p:not(.fn){grid-column:auto}
+ .fct:nth-child(3n+2){margin-top:64px}
+ .fct:nth-child(3n+2) .pol2{margin-left:auto}
+ .fct h3{margin:6px 0 10px}
+}
+.fct,.fct:nth-child(even){display:flex;gap:20px;align-items:center}
+.fct:nth-child(even){flex-direction:row-reverse}
+.fct .pol2{flex:0 0 44%;grid-row:auto;order:0!important}
+.fct .ft{flex:1;min-width:0}
+.fct .ft h3{margin:6px 0 10px}
+.fct .pol2 img{height:auto!important;aspect-ratio:4/5;object-fit:cover}
+@media (min-width:900px){
+ .fct,.fct:nth-child(even){flex-direction:column;align-items:stretch;gap:0}
+ .fct .pol2{flex:none;width:82%}
+}
+/* v6.6 polaroid strip: number only */
+.fct .pol2 figcaption{font-family:var(--display,inherit);font-style:normal;font-weight:800;font-size:.8rem;letter-spacing:.16em;color:#9aa0b8;left:12px;bottom:9px}
+.fct .ft h3{margin-top:0}
+/* v6.7 cursor: one cursor only (native hidden), sun dot that follows tight */
+@media (hover:hover) and (pointer:fine){
+  html.hascur, html.hascur *{cursor:none!important}
+  html.hascur input, html.hascur textarea{cursor:text!important}
+  .cursor{width:14px;height:14px;margin:-7px 0 0 -7px;background:var(--sun);box-shadow:0 0 0 2px rgba(11,18,48,.18)}
+  .cursor.link{width:40px;height:40px;margin:-20px 0 0 -20px;background:transparent;border:2px solid var(--sun);box-shadow:none}
+  .cursor.big{width:84px;height:84px;margin:-42px 0 0 -42px;background:var(--sun)}
+  .cursor.press{scale:.8}
+}
+.fct .pol2 figcaption{font-family:var(--serif);font-style:italic;font-weight:400;font-size:.86rem;letter-spacing:0;color:#2a2f45;left:12px;right:12px;bottom:8px;line-height:1.15}
+@media (max-width:899px){.fct .pol2{padding-bottom:44px}.fct .pol2 figcaption{font-size:.74rem}}
+/* v6.8 terminal card */
+.fct .tbox{background:#fff}
+.term{background:#0d1117;border-radius:3px;aspect-ratio:4/5;display:flex;flex-direction:column;overflow:hidden}
+.term .tbar{display:flex;align-items:center;gap:5px;padding:7px 9px;background:#1b222c}
+.term .tbar i{width:8px;height:8px;border-radius:50%;background:#ff5f57}.term .tbar i:nth-child(2){background:#febc2e}.term .tbar i:nth-child(3){background:#28c840}
+.term .tbar b{margin-left:6px;font:500 .62rem ui-monospace,Consolas,monospace;color:#8b949e}
+.term pre{margin:0;padding:12px 11px;font:500 clamp(.6rem,1.9vw,.74rem)/1.55 ui-monospace,Consolas,"Courier New",monospace;color:#c9d1d9;white-space:pre-wrap;word-break:break-word;flex:1}
+.term .tl{display:block}.term .tl.in{color:#7ee787}.term .tl.out{color:#c9d1d9;padding-left:0}
+.js .term .tl{visibility:hidden}.js .term.go .tl.on{visibility:visible}
+.term .tl.cur::after{content:"▋";color:#7ee787;margin-left:2px;animation:tblink 1s steps(1) infinite}
+@keyframes tblink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.js .term .tl{visibility:visible}}
+.term{aspect-ratio:auto;min-height:230px}
+@media (max-width:899px){
+ .fct:has(.tbox){flex-direction:column!important;align-items:stretch}
+ .fct .pol2.tbox{flex:none;width:100%;transform:rotate(-1.5deg)}
+ .term{min-height:0}
+ .term pre{font-size:.8rem}
+}
+/* v6.9 LinkedIn up front + Riazor inset */
+.lin{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);color:inherit;flex:none;transition:background .2s,color .2s,border-color .2s}
+.lin svg{width:17px;height:17px}
+.lin:hover{background:#0a66c2;border-color:#0a66c2;color:#fff}
+.top .lin{margin-left:auto}
+.top .lin+.pill{margin-left:0}
+@media (min-width:900px){.top .lin{margin-left:auto}}
+.hli{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-weight:700;text-decoration:none;border-bottom:2px solid var(--sun);padding-bottom:2px;width:max-content}
+.hli svg{width:16px;height:16px}
+.hli:hover{color:var(--sun-2)}
+.libtn{display:inline-flex;align-items:center;gap:10px;margin:4px 0 6px;padding:13px 20px;border-radius:99px;background:#0a66c2;color:#fff;font-weight:700;font-size:1.02rem;text-decoration:none;transition:transform .2s,background .2s;width:max-content;max-width:100%}
+.libtn svg{width:18px;height:18px;flex:none}
+.libtn:hover{background:#004182;transform:translateY(-2px)}
+.linote{font-size:.9rem;opacity:.85;margin-bottom:22px}
+.linote .li{font-size:.9rem;font-weight:600;overflow-wrap:anywhere}
+.mfoot a{color:inherit}
+.fct .pol2 .inset{position:absolute;right:-14%;bottom:-12%;width:52%;background:#fff;padding:5px 5px 22px;box-shadow:0 12px 26px rgba(6,10,30,.4);transform:rotate(7deg);z-index:2;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.fct .pol2 .inset img{aspect-ratio:4/5;object-position:50% 30%}
+.fct .pol2 .inset em{position:absolute;left:6px;right:6px;bottom:4px;font-family:var(--serif);font-size:.66rem;line-height:1.1;color:#2a2f45}
+.fct:hover .pol2 .inset{transform:rotate(2deg) translate(4px,-4px)}
+@media (max-width:899px){.fct .pol2 .inset{right:-8%;bottom:-10%;width:48%}}
+.fct .pol2 .inset{top:-9%;bottom:auto;right:-12%;width:46%}
+@media (max-width:899px){.fct .pol2 .inset{top:-7%;bottom:auto;right:-9%;width:44%}}
+.c2 img{object-position:4% 45%}
+@media (max-width:899px){.fct .pol2 .inset{padding:4px 4px 18px}.fct .pol2 .inset em{font-size:.56rem;white-space:nowrap;overflow:hidden;text-overflow:clip;bottom:3px;left:4px;right:4px}}
+@media (max-width:899px){.fct .pol2 .inset em{font-size:.52rem}}
+</style>
+<link rel="alternate" hreflang="en" href="https://pabloquinteirobernal.github.io/"><link rel="alternate" hreflang="es" href="https://pabloquinteirobernal.github.io/es/"><link rel="alternate" hreflang="gl" href="https://pabloquinteirobernal.github.io/gl/"><link rel="alternate" hreflang="x-default" href="https://pabloquinteirobernal.github.io/"><style>.lang{display:flex;gap:2px;margin-right:10px;font:700 .72rem/1 var(--display,inherit);letter-spacing:.08em}.lang a{padding:8px 7px;border-radius:99px;color:inherit;opacity:.6;text-decoration:none;min-width:30px;text-align:center}.lang a[aria-current]{opacity:1;background:rgba(255,138,31,.18);color:#FF8A1F}.lang a:hover{opacity:1}@media (max-width:520px){.lang{margin-right:4px}.lang a{padding:8px 5px;min-width:26px}}@media (max-width:430px){.top .pill{display:none}}</style></head>
+<body>
+<a class="skip" href="#thesis">Saltar al contenido</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="peek" aria-hidden="true"><img src="" alt=""></div>
+<header class="top">
+  <a class="mono" href="#top" aria-label="Pablo Quinteiro Bernal, volver arriba"><i></i>PQB</a>
+  <nav aria-label="Secciones"><a href="#now">Ahora</a><a href="#people">Personas</a><a href="#work">Proyectos</a><a href="#path">Trayectoria</a><a href="#credentials">Formación</a><a href="#beyond">Fuera del trabajo</a></nav>
+  <a class="lin" href="https://www.linkedin.com/in/pabloquinteirobernal" rel="noopener" aria-label="Perfil de LinkedIn de Pablo Quinteiro Bernal"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4z"/></svg></a>
+  <div class="lang" role="navigation" aria-label="Language"><a href="../" hreflang="en" lang="en" title="English">EN</a><a href="./" hreflang="es" lang="es" title="Español" aria-current="page">ES</a><a href="../gl/" hreflang="gl" lang="gl" title="Galego">GL</a></div><a class="pill" href="#contact">Escríbeme</a>
+  <button type="button" class="mbtn" aria-expanded="false" aria-controls="mnav"><span class="mbl">Menú</span><i aria-hidden="true"></i></button>
+</header>
+<nav class="mnav" id="mnav" aria-label="Secciones" hidden>
+  <ol><li><a href="#now"><b>02</b>Ahora</a></li><li><a href="#people"><b>03</b>Personas</a></li><li><a href="#work"><b>04</b>Proyectos</a></li><li><a href="#path"><b>05</b>Trayectoria</a></li><li><a href="#credentials"><b>06</b>Formación</a></li><li><a href="#beyond"><b>07</b>Fuera del trabajo</a></li><li><a href="#contact"><b>08</b>Escríbeme</a></li></ol>
+  <p class="mfoot">pablo.quinteiro.bernal@gmail.com<br><a href="https://www.linkedin.com/in/pabloquinteirobernal" rel="noopener">LinkedIn ↗</a></p>
+</nav>
+<div class="cursor" aria-hidden="true"><span></span></div>
+<main id="top">
+<section class="hero grain">
+  <div class="sun" aria-hidden="true"></div>
+  <h1 class="name" aria-label="Pablo Quinteiro Bernal"><span class="row"><span class="l">Pablo</span></span><span class="row"><span class="l">Quinteiro</span></span><span class="row"><span class="l">Bernal<span class="pt" aria-hidden="true"></span></span></span></h1>
+  <img class="cut" src="../img/2cff73b46f.webp" alt="Retrato de Pablo Quinteiro Bernal, sonriendo con los brazos cruzados" width="1011" height="1416" decoding="async">
+  <div class="badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="c" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#c" textLength="286" lengthAdjust="spacing">Open to grow! · Open to grow! · </textPath></text><circle class="dot" cx="60" cy="60" r="13"/></svg></div>
+  <a class="cue" href="#thesis" aria-label="Bajar a la siguiente sección"><span>Baja</span><i></i></a>
+  <div class="hero-foot"><p class="role"><span>Business Factory BioTrack Manager</span><span>Business Strategy Manager en BIOGA</span></p><p class="focus">Desarrollo de negocio biotech · Inversión · Gestión de programas</p><p class="loc">Cofundador de GalBiotec · Galicia, España</p><a class="hli" href="https://www.linkedin.com/in/pabloquinteirobernal" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4z"/></svg><span>Salúdame en LinkedIn</span> ↗</a></div>
+</section>
+
+<section class="thesis" id="thesis">
+  <figure><img src="../img/2c0ebd222f.webp" alt="Pablo Quinteiro Bernal en un atril ante el público sentado, con el cartel del programa y una pantalla al lado" width="1832" height="1100" decoding="async"></figure>
+  <div class="txt"><p class="kick"><b>01</b>El trabajo de verdad</p><p class="big">Mi cargo dice estrategia. Casi todos los días, el trabajo de verdad es <em>hablar con la gente</em>: fundadores, investigadores, inversores y las empresas que podrían usar lo que construyen.</p><div class="howl"><h3 class="h3k">Cómo trabajo</h3><ol><li>Primero escucho.</li><li>Entiendo el producto antes de proponer nada.</li><li>Hago seguimiento. Nada se muere en mi bandeja de entrada.</li><li>Cumplo lo que digo, también las promesas pequeñas.</li><li>Aprendo de quien sabe más.</li></ol></div><p class="cap">StartUp &amp; Investor Day, Business Factory BioTrack. Santiago de Compostela, noviembre de 2026.</p></div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div class="track"><img src="../img/1c710f608e.webp" alt="" width="531" height="300" loading="lazy" decoding="async"><img src="../img/1f3774c164.webp" alt="" width="451" height="300" loading="lazy" decoding="async"><img src="../img/1eb9e51906.webp" alt="" width="534" height="300" loading="lazy" decoding="async"><img src="../img/5d66650aec.webp" alt="" width="450" height="300" loading="lazy" decoding="async"><img src="../img/3b0ec95dda.webp" alt="" width="450" height="300" loading="lazy" decoding="async"><img src="../img/80e8777b29.webp" alt="" width="400" height="300" loading="lazy" decoding="async"><img src="../img/bc5a93fb79.webp" alt="" width="400" height="300" loading="lazy" decoding="async"><img src="../img/594bd8e7aa.webp" alt="" width="450" height="300" loading="lazy" decoding="async"><img src="../img/6339a9f07f.webp" alt="" width="400" height="300" loading="lazy" decoding="async"><img src="../img/96377c8744.webp" alt="" width="619" height="300" loading="lazy" decoding="async"><img src="../img/62df66ad4c.webp" alt="" width="534" height="300" loading="lazy" decoding="async"></div></div>
+
+
+<section class="now grain" id="now"><div class="glow" aria-hidden="true"></div><div class="wrap">
+  <div class="sh" data-n="02"><div><p class="kick"><b>02</b>Lo que llevo ahora</p><h2>Business Factory BioTrack</h2></div><p class="lead">La aceleradora biotech que IGAPE y XesGalicia impulsan con BIOGA, y una medida propia de la Estrategia gallega de biotecnología 2026-2030. La coordino desde agosto de 2026.</p></div>
+  <div class="collage"><figure class="zoom c1 rv"><button type="button" class="zb" aria-label="Ampliar foto: Explaining the programme&#x27;s challenge and its three verticals. Santiago de Compostela, October 2026."><img src="../img/108b239d1c.webp" alt="Pablo explicando una diapositiva sobre el reto del programa y sus tres verticales" width="1600" height="1008" loading="lazy" decoding="async"></button><figcaption>Explicando el reto del programa y sus tres verticales. Santiago de Compostela, octubre de 2026.</figcaption></figure><figure class="zoom c2 rv"><button type="button" class="zb" aria-label="Ampliar foto: First slide of the day: my name, and no turning back. Santiago de Compostela, October 2026."><img src="../img/adcfb24c9e.webp" alt="Pablo de pie junto a una diapositiva proyectada con su nombre y su cargo, Business Factory BioTrack Manager en BIOGA" width="1000" height="1000" loading="lazy" decoding="async"></button><figcaption>Primera diapositiva del día: mi nombre, y ya no hay vuelta atrás. Santiago de Compostela, octubre de 2026.</figcaption></figure><figure class="zoom c3 rv"><button type="button" class="zb" aria-label="Ampliar foto: Presenting the programme in Vigo, October 2026."><img src="../img/2cd3951191.webp" alt="Pablo presentando el programa en una sala de Vigo" width="1000" height="712" loading="lazy" decoding="async"></button><figcaption>Presentando el programa en Vigo, octubre de 2026.</figcaption></figure></div>
+  <ul class="facts"><li class="rv" style="--i:0"><span class="fnum"><span class="v" data-to="3">3</span></span><strong>jornadas de presentación</strong><span>A Coruña, Vigo y Santiago, octubre de 2026</span></li><li class="rv" style="--i:1"><span class="fnum"><span class="v" data-to="30">30</span></span><strong>candidaturas</strong><span>en la primera convocatoria, octubre de 2026</span></li></ul>
+  <div class="two">
+    <div class="mineb"><h3 class="h3k">Qué hago en él</h3><ol class="mlist"><li class="rv">Coordino el programa por parte del clúster y lidero su equipo.</li><li class="rv">Para el lanzamiento gestioné las comunicaciones con los licitadores de los concursos de secretaría técnica y de comunicación.</li><li class="rv">Este otoño lo presenté en Vigo y en Santiago de Compostela con la primera convocatoria abierta.</li></ol>
+      <a class="src" href="https://bfbiotrack.com" rel="noopener">bfbiotrack.com, la web del programa</a></div>
+    <div class="flow rv"><h3 class="h3k">Cómo funciona una edición</h3><ol class="steps"><li style="--i:0"><i></i><span>Convocatoria</span></li><li style="--i:1"><i></i><span>Entrevistas</span></li><li style="--i:2"><i></i><span>StartUp &amp; Investor Day</span></li><li style="--i:3"><i></i><span>Selección</span></li><li style="--i:4"><i></i><span>12 meses de recorrido con empresas tractoras</span></li></ol></div>
+  </div>
+</div></section>
+
+<section class="people sheet" id="people" data-tone="light"><div class="wrap">
+  <div class="sh" data-n="03"><div><p class="kick"><b>03</b>Números</p><h2>Contado en personas</h2></div><p class="lead">Si el trabajo es hablar con la gente, lo justo es medirlo en personas.</p></div>
+  <div class="sgrid"><div class="stat rv"><span class="num"><b class="pre">+</b><span class="v" data-to="150">150</span><i></i></span><p>entidades socias del clúster cuyo ciclo de socio llevo yo</p></div><div class="stat rv"><span class="num"><b class="pre">+</b><span class="v" data-to="280">280</span><i></i></span><p>contactos con nombre en +110 entidades de mi red de trabajo</p></div><div class="stat rv"><span class="num"><b class="pre">~</b><span class="v" data-to="50">50</span><i></i></span><p>entidades se asociaron al clúster en mi etapa</p></div><div class="stat rv"><span class="num"><b class="pre">+</b><span class="v" data-to="570">570</span><i></i></span><p>alumnos de secundaria de 22 centros alcanzados por Biotechnofarm, el programa de divulgación de GalBiotec que dirigí</p></div><div class="stat rv"><span class="num"><b class="pre">+</b><span class="v" data-to="13">13</span><i></i></span><p>personas acompañadas como mentor o tutor</p></div><div class="stat rv"><span class="num"><span class="v" data-to="4">4</span><i></i></span><p>programas de mentoría en los que hoy soy mentor</p></div></div>
+  <div class="trio"><div class="tcol rv"><figure class="zoom tm"><button type="button" class="zb" aria-label="Ampliar foto: Speaking at the StartUp &amp; Investor Day. Santiago de Compostela, November 2026."><img src="../img/b211cf3b2a.webp" alt="Pablo hablando en un atril con micrófono, gesticulando con una mano, con el público desenfocado delante" width="1031" height="1100" loading="lazy" decoding="async"></button><figcaption>Hablando en el StartUp &amp; Investor Day. Santiago de Compostela, noviembre de 2026.</figcaption></figure><h3>Ponencias</h3><p>Ponente dos años seguidos en Biotechforum (Farmaforum, Madrid), repasando el sector biotech español junto a AseBio.</p></div><div class="tcol rv"><div class="tm tcard" aria-hidden="true"><span>Mentor en</span><b>cuatro</b><span>programas</span></div><h3>Mentoría</h3><p>Xuventude Mentoring, Proxecto Mentoring USC, Incuba Emprende y UIE. En dos de ellos fui antes mentorizado, así que sé qué preguntas merece la pena hacer pronto. También apoyo al MBA biotech en el que me formé: mentoría a alumnos, contenidos y búsqueda de docentes.</p></div><div class="tcol rv"><figure class="zoom tm"><button type="button" class="zb" aria-label="Ampliar foto: At the BAC biotechnology congress in Badajoz."><img src="../img/b21992107d.webp" alt="Un grupo de jóvenes posando con carteles delante de las lonas del congreso" width="817" height="1024" loading="lazy" decoding="async"></button><figcaption>En el congreso de biotecnología BAC, en Badajoz.</figcaption></figure><h3>Comunidad</h3><p>Cofundé GalBiotec, la asociación gallega de biotecnología, y estoy en su junta directiva desde su constitución: presidente en 2023-24 y vicepresidente desde 2024. Representante de Galicia en FEBiotec desde 2020.</p></div></div>
+</div></section>
+
+<section class="work sheet" id="work"><div class="wrap">
+  <div class="sh" data-n="04"><div><p class="kick"><b>04</b>Proyectos elegidos</p><h2>Nueve proyectos más, con mi parte en cada uno</h2></div><p class="lead">Cada uno cuenta qué era el proyecto y cuál fue mi parte. Cuando fue trabajo de equipo, también lo dice.</p></div>
+  <div class="idxl"><article class="acc open" id="strategy"><h3><button type="button" aria-expanded="true" aria-controls="p-strategy"><span class="n">01</span><span class="t">Estrategia gallega de biotecnología 2026-2030<small>GAIN con BIOGA · 2026</small></span><span class="tease">20 sesiones de entrevistas</span><span class="pm" aria-hidden="true"></span></button></h3><div class="panel" id="p-strategy"><div class="pin"><div class="pg"><div class="media gal"><figure class="zoom m1"><button type="button" class="zb" aria-label="Ampliar foto: Official presentation of the Strategy, Cidade da Cultura, Santiago de Compostela, 26 June 2026."><img src="../img/2c1bc9a1d3.webp" alt="Una mesa redonda en el escenario bajo una pantalla que dice Como acadar a excelencia en Galicia" width="1150" height="647" loading="lazy" decoding="async"></button><figcaption>Presentación oficial de la Estrategia, Cidade da Cultura, Santiago de Compostela, 26 de junio de 2026.</figcaption></figure></div><div class="ctext"><p class="context">La tercera edición de la estrategia biotech gallega, impulsada por la Xunta de Galicia a través de su agencia de innovación, GAIN.</p><p class="mine"><span class="lab">Mi papel</span>Desde BIOGA colaboré con GAIN en su coordinación: diseñé y llevé a cabo la consulta a los agentes y revisé el conjunto final de documentos bilingües.</p><ul class="chips" aria-label="Resultados"><li>20 sesiones de entrevistas</li><li>Unas 50 personas de +30 entidades</li><li>2 talleres</li></ul><a class="src" href="https://www.xunta.gal/es/notas-de-prensa/-/nova/026127/rueda-destaca-que-nueva-estrategia-biotecnologia-galicia-busca-incrementar-20" rel="noopener">Nota de prensa de la Xunta de Galicia, 26 de junio de 2026</a></div></div></div></div></article><article class="acc" id="bionorth"><h3><button type="button" aria-expanded="false" aria-controls="p-bionorth"><span class="n">02</span><span class="t">BioNorth Santiago 2025<small>GalBiotec y FEBiotec · 2025</small></span><span class="tease">Aforo completo, +200 asistentes</span><span class="pm" aria-hidden="true"></span></button></h3><div class="panel" id="p-bionorth"><div class="pin"><div class="pg"><div class="media gal"><figure class="zoom m1"><button type="button" class="zb" aria-label="Ampliar foto: A careers round table in a full auditorium. BioNorth Santiago 2025, Faculty of Biology, USC."><img src="../img/87fa96ee98.webp" alt="Un auditorio universitario lleno frente a una mesa redonda bajo lonas de BioNorth" width="1150" height="630" loading="lazy" decoding="async"></button><figcaption>Una mesa redonda sobre salidas profesionales con el auditorio lleno. BioNorth Santiago 2025, Facultad de Biología, USC.</figcaption></figure></div><div class="ctext"><p class="context">El 10.º Encuentro de Jóvenes Biotecnólogos del Norte de España, organizado por GalBiotec y FEBiotec en la Universidad de Santiago de Compostela en noviembre de 2025.</p><p class="mine"><span class="lab">Mi papel</span>Coordinador general y responsable de patrocinios, junto a otros dos coordinadores. Propuse Santiago como sede y llevé los patrocinios.</p><ul class="chips" aria-label="Resultados"><li>Aforo completo, +200 asistentes</li><li>24 entidades colaboradoras</li><li>+16.000 € en apoyo económico y en especie, de ellos +6.500 € en efectivo</li><li>+120 % sobre el objetivo presupuestado, con cierre en superávit</li></ul><a class="src" href="https://www.xunta.gal/notas-de-prensa/-/nova/018520/roman-rodriguez-gaba-potencial-sector-biotecnoloxico-galicia-que-consolida-como" rel="noopener">Nota de prensa de la Xunta de Galicia, 7 de noviembre de 2025</a></div></div></div></div></article><article class="acc" id="biodays"><h3><button type="button" aria-expanded="false" aria-controls="p-biodays"><span class="n">03</span><span class="t">Galicia Biodays<small>BIOGA · 2024 y 2026</small></span><span class="tease">+500 reuniones bilaterales</span><span class="pm" aria-hidden="true"></span></button></h3><div class="panel" id="p-biodays"><div class="pin"><div class="pg"><div class="media gal two"><figure class="zoom m1"><button type="button" class="zb" aria-label="Ampliar foto: Galicia Biodays, Vigo."><img src="../img/c5d3b38774.webp" alt="Una sala de exposición llena en Galicia Biodays, vista desde arriba" width="900" height="505" loading="lazy" decoding="async"></button><figcaption>Galicia Biodays, Vigo.</figcaption></figure><figure class="zoom m2"><button type="button" class="zb" aria-label="Ampliar foto: The team at Galicia Biodays."><img src="../img/f54b294da4.webp" alt="Un grupo de compañeros posando en broma sobre la alfombra roja de Galicia Biodays" width="800" height="600" loading="lazy" decoding="async"></button><figcaption>El equipo en Galicia Biodays.</figcaption></figure></div><div class="ctext"><p class="context">El gran evento bienal de BIOGA. En tres ediciones ha pasado de +800 a +1.000 inscritos.</p><p class="mine"><span class="lab">Mi papel</span>En la edición de 2026, en Vigo, gestioné una cartera de cuentas de empresas y la relación con patrocinadores, y administré la plataforma de reuniones. En 2024 trabajé en su promoción desde comunicación.</p><ul class="chips" aria-label="Resultados"><li>+1.000 inscritos (2026)</li><li>+360 entidades</li><li>+500 reuniones bilaterales en la plataforma</li><li>Profesionales de 15 países</li></ul></div></div></div></div></article><article class="acc" id="obradoiro"><h3><button type="button" aria-expanded="false" aria-controls="p-obradoiro"><span class="n">04</span><span class="t">Obradoiro de Hibridación Sectorial<small>BIOGA, con financiación del IGAPE · 2026</small></span><span class="tease">89 % de asistencia</span><span class="pm" aria-hidden="true"></span></button></h3><div class="panel" id="p-obradoiro"><div class="pin"><div class="pg"><div class="media gal"><figure class="zoom m1"><button type="button" class="zb" aria-label="Ampliar foto: Second session of the Obradoiro, Biopolo Sionlla, 12 March 2026."><img src="../img/c749f83f26.webp" alt="Una sala de taller con participantes en mesas y una pantalla que dice Obradoiros de hibridación sectorial" width="1150" height="485" loading="lazy" decoding="async"></button><figcaption>Segunda sesión del Obradoiro, Biopolo Sionlla, 12 de marzo de 2026.</figcaption></figure></div><div class="ctext"><p class="context">Un programa de innovación entre sectores, financiado por el IGAPE y llevado por BIOGA con otros dos clústeres, en cuatro sesiones entre febrero y mayo de 2026.</p><p class="mine"><span class="lab">Mi papel</span>Convoqué las cuatro sesiones, capté a los participantes uno a uno y dirigí la sesión final de pitch y encuentros.</p><ul class="chips" aria-label="Resultados"><li>9 empresas completaron las cuatro sesiones</li><li>Los cinco indicadores comprometidos, cumplidos; cuatro, superados</li><li>89 % de asistencia (objetivo: 80 %)</li><li>6 ideas de proyecto y 3 pilotos</li><li>Satisfacción de 4,5 sobre 5</li></ul></div></div></div></div></article><article class="acc" id="bioinvestor"><h3><button type="button" aria-expanded="false" aria-controls="p-bioinvestor"><span class="n">05</span><span class="t">BioInvestor Program<small>BIOGA · 2025</small></span><span class="tease">Pitch day ante inversores</span><span class="pm" aria-hidden="true"></span></button></h3><div class="panel" id="p-bioinvestor"><div class="pin"><div class="pg"><div class="media gal two"><figure class="zoom m1"><button type="button" class="zb" aria-label="Ampliar foto: On stage at BioInvestor Days 2025."><img src="../img/6e0fe54967.webp" alt="Un grupo de personas de pie en un escenario delante de una pantalla de BioInvestor Days" width="950" height="633" loading="lazy" decoding="async"></button><figcaption>En el escenario de BioInvestor Days 2025.</figcaption></figure><figure class="zoom m2"><button type="button" class="zb" aria-label="Ampliar foto: BioInvestor Days 2025."><img src="../img/be7ac4bd24.webp" alt="Pablo escuchando durante una conversación en un evento" width="644" height="1100" loading="lazy" decoding="async"></button><figcaption>BioInvestor Days 2025.</figcaption></figure></div><div class="ctext"><p class="context">El programa de BIOGA que prepara proyectos biotech para buscar inversión, en su undécima edición en 2025 y llevado por el equipo del clúster.</p><p class="mine"><span class="lab">Mi papel</span>Echo una mano: acompaño a los proyectos participantes, organizo el pitch day ante inversores y preparé la lista de difusión de proyectos de investigación y empresas para la convocatoria de la undécima edición.</p><ul class="chips" aria-label="Resultados"><li>Undécima edición (2025)</li><li>Pitch day ante inversores</li><li>Lista de difusión de la convocatoria</li></ul></div></div></div></div></article><article class="acc" id="biospain"><h3><button type="button" aria-expanded="false" aria-controls="p-biospain"><span class="n">06</span><span class="t">BioSpain: el pabellón gallego<small>BIOGA en la delegación Galicia Bio · 2025 y 2026</small></span><span class="tease">12 empresas en el pabellón</span><span class="pm" aria-hidden="true"></span></button></h3><div class="panel" id="p-biospain"><div class="pin"><div class="pg"><div class="media gal"><figure class="zoom m1"><button type="button" class="zb" aria-label="Ampliar foto: The Galician delegation at BioSpain 2025."><img src="../img/afd6999067.webp" alt="Un grupo grande de personas, Pablo entre ellas, delante del pabellón de Galicia en BioSpain" width="1150" height="531" loading="lazy" decoding="async"></button><figcaption>La delegación gallega en BioSpain 2025.</figcaption></figure></div><div class="ctext"><p class="context">BioSpain es la feria nacional de biotecnología que organiza AseBio. Galicia acude como una sola delegación encabezada por GAIN, y BIOGA coordina a las empresas.</p><p class="mine"><span class="lab">Mi papel</span>Coordino cada año la participación empresarial del clúster: captación de socios, espacio en el estand y el acuerdo de colaboración con AseBio.</p><ul class="chips" aria-label="Resultados"><li>12 empresas en el pabellón gallego (Bilbao, 2026)</li><li>De la captación a la lista oficial de expositores</li></ul></div></div></div></div></article><article class="acc" id="ai"><h3><button type="button" aria-expanded="false" aria-controls="p-ai"><span class="n">07</span><span class="t">Herramientas de IA y formación del equipo<small>BIOGA · 2023 – actualidad</small></span><span class="tease">Cuatro proveedores, seis personas</span><span class="pm" aria-hidden="true"></span></button></h3><div class="panel" id="p-ai"><div class="pin"><div class="pg"><div class="media poster p-cobalt" aria-hidden="true"><span class="bigstat">4</span><span class="pcap">proveedores con precio para entidades sin ánimo de lucro, implantado en seis personas</span></div><div class="ctext"><p class="context">Desde 2023 soy quien evalúa, configura y explica las herramientas digitales y de IA del clúster.</p><p class="mine"><span class="lab">Mi papel</span>Conseguí precio para entidades sin ánimo de lucro de cuatro proveedores, preparé el caso de negocio, diseñé el modelo de uso y lo implanté en el equipo de seis personas, al que formo en sesiones prácticas. Claude y Gemini los pago yo, porque quiero saber qué pueden hacer estas herramientas antes de que nadie me lo pregunte. Aquí no hay cifras de productividad: todavía no las he medido bien, así que no las doy.</p><ul class="chips" aria-label="Resultados"><li>Precio sin ánimo de lucro de cuatro proveedores</li><li>Implantado en seis personas</li></ul></div></div></div></div></article><article class="acc" id="report"><h3><button type="button" aria-expanded="false" aria-controls="p-report"><span class="n">08</span><span class="t">Informe BIOGA<small>BIOGA para GAIN · 2025 – actualidad</small></span><span class="tease">Siete fuentes de datos</span><span class="pm" aria-hidden="true"></span></button></h3><div class="panel" id="p-report"><div class="pin"><div class="pg"><div class="media poster p-bone" aria-hidden="true"><span class="bigstat">7</span><span class="pcap">fuentes de datos, una de ellas propia del clúster</span></div><div class="ctext"><p class="context">El informe anual del sector biotech gallego, un entregable del convenio del clúster con GAIN.</p><p class="mine"><span class="lab">Mi papel</span>Coordino el informe y dirijo a sus proveedores de análisis y diseño. En la edición de 2024 coordiné entrevistas con seis directivos, entre ellos el director de la agencia gallega de innovación.</p><ul class="chips" aria-label="Resultados"><li>Siete fuentes de datos, una de ellas propia del clúster</li><li>Seis entrevistas a directivos (edición 2024)</li></ul></div></div></div></div></article><article class="acc" id="nura"><h3><button type="button" aria-expanded="false" aria-controls="p-nura"><span class="n">09</span><span class="t">NURA, proyecto final del MBA<small>IFFE Business School · 2024 – 2025</small></span><span class="tease">Máxima calificación</span><span class="pm" aria-hidden="true"></span></button></h3><div class="panel" id="p-nura"><div class="pin"><div class="pg"><div class="media gal two"><figure class="zoom m1"><button type="button" class="zb" aria-label="Ampliar foto: MBA closing ceremony, IFFE Business School, 2025."><img src="../img/4d48c78e3e.webp" alt="Pablo dando la mano en el escenario de la clausura de IFFE Business School" width="950" height="689" loading="lazy" decoding="async"></button><figcaption>Clausura del MBA, IFFE Business School, 2025.</figcaption></figure><figure class="zoom m2"><button type="button" class="zb" aria-label="Ampliar foto: Closing ceremony, IFFE Business School, 2025."><img src="../img/5dd5983eab.webp" alt="Graduados lanzando las bandas al aire delante de un pazo rosa" width="800" height="534" loading="lazy" decoding="async"></button><figcaption>Clausura, IFFE Business School, 2025.</figcaption></figure></div><div class="ctext"><p class="context">El trabajo de fin de máster de mi MBA en Biotechnology Business Management, hecho en un equipo de cuatro y presentado en junio de 2025.</p><p class="mine"><span class="lab">Mi papel</span>Hicimos el plan de empresa completo de una SaaS B2B ficticia para granjas de interior: sensores IoT, IA y trazabilidad con blockchain, con su mercado, arquitectura técnica, modelo financiero y estructura legal. Mi parte en el ejercicio fue la técnica.</p><ul class="chips" aria-label="Resultados"><li>Máxima calificación</li></ul></div></div></div></div></article></div>
+  <details class="also fold"><summary><span class="h3k">También consta</span><span class="fc">7 más</span><i aria-hidden="true"></i></summary><ul><li>Coautor de «Biotecnoloxía en Galicia: síntese e 10 propostas» (USC, de próxima publicación), con los datos del sector.</li><li>Coorganicé el XVII SDDN Meeting (A Coruña, 2025) con el equipo del clúster: dosier de patrocinio y 17 inscripciones de socios.</li><li>Acogí a un grupo de 17 alumnos de máster en el Talent Day de BioSpain 2026, de la agenda a las presentaciones con empresas.</li><li>Cerré yo solo dos intercambios: inscripciones recíprocas en eventos, descuentos para socios y una plaza de formación para el clúster.</li><li>Colaboré en IBERO_BIO, un proyecto Interreg España-Portugal liderado por el clúster (12 socios, +1,9 M€), en la certificación de gastos.</li><li>Parte del equipo de seis personas que logró la acreditación europea ECEI Bronze del clúster (ESCA, 2025).</li><li>Formé y supervisé a becarios en contenidos, eventos y sistemas de socios, validando lo que publicaban.</li></ul></details>
+</div></section>
+
+<section class="path sheet" id="path" data-tone="light">
+  <div class="wrap"><div class="sh" data-n="05"><div><p class="kick"><b>05</b>Trayectoria</p><h2>De la ciencia a la <em>gestión</em></h2></div><p class="lead">Biotecnólogo que dejó pronto el laboratorio: investigación en el CiMUS, el área comercial en una empresa de servicios genómicos y, desde 2023, estrategia de negocio en BIOGA, seleccionado por su Junta Directiva.</p></div></div>
+  <div class="railwrap">
+    <ol class="rail chaps" tabindex="0" aria-label="Trayectoria, desliza a los lados"><li class="chap"><span class="cn" aria-hidden="true">01</span><figure class="zoom cimg c-usc"><button type="button" class="zb" aria-label="Ampliar foto: Graduation day, University of Santiago de Compostela."><img src="../img/493e400e4c.webp" alt="Graduados con bandas azules posando delante de un edificio de la Universidad de Santiago de Compostela" width="900" height="562" loading="lazy" decoding="async"></button><figcaption>Día de la graduación, Universidad de Santiago de Compostela.</figcaption></figure><p class="when">2018 – 2022</p><h3>Universidad de Santiago de Compostela</h3><p class="what">Grado en Biotecnología, mención en Biotecnología Sanitaria</p></li><li class="chap"><span class="cn" aria-hidden="true">02</span><figure class="zoom cimg c-hood"><button type="button" class="zb" aria-label="Ampliar foto: Cell culture at CiMUS."><img src="../img/e18d60a459.webp" alt="Una mano con guante haciendo el signo de la paz dentro de una campana de cultivo celular" width="820" height="1093" loading="lazy" decoding="async"></button><figcaption>Cultivo celular en el CiMUS.</figcaption></figure><div class="thumbs"><figure class="zoom th"><button type="button" class="zb" aria-label="Ampliar foto: Presenting results on chemotherapy-induced cardiotoxicity."><img src="../img/0f94fdea67.webp" alt="Pablo presentando una diapositiva de resultados en una sala de reuniones" width="520" height="389" loading="lazy" decoding="async"></button><figcaption>Presentando resultados sobre cardiotoxicidad inducida por quimioterapia.</figcaption></figure><figure class="zoom th"><button type="button" class="zb" aria-label="Ampliar foto: Science outreach with CiMUS."><img src="../img/acd6676d88.webp" alt="Pablo con una camiseta verde del CiMUS junto a un estand de divulgación con un microscopio" width="520" height="650" loading="lazy" decoding="async"></button><figcaption>Divulgación científica con el CiMUS.</figcaption></figure></div><p class="when">sep. 2021 – feb. 2023</p><h3>CiMUS (USC)</h3><p class="what">Research Assistant, Área Cardiovascular (cardioCHUS)</p><p class="note">Investigación in vitro sobre cardiotoxicidad inducida por quimioterapia, llevada a tres congresos científicos.</p></li><li class="chap"><span class="cn" aria-hidden="true">03</span><figure class="zoom cimg c-allg"><button type="button" class="zb" aria-label="Ampliar foto: AllGenetics &amp; Biology, A Coruña."><img src="../img/6d5ee9add1.webp" alt="Una foto de equipo delante de la oficina de AllGenetics" width="1000" height="591" loading="lazy" decoding="async"></button><figcaption>AllGenetics &amp; Biology, A Coruña.</figcaption></figure><div class="thumbs"><figure class="zoom th"><button type="button" class="zb" aria-label="Ampliar foto: The office in A Coruña."><img src="../img/1d8f8c7b78.webp" alt="La oficina de AllGenetics tras una pared de cristal, con un sofá y una mesa de reuniones" width="520" height="471" loading="lazy" decoding="async"></button><figcaption>La oficina de A Coruña.</figcaption></figure></div><p class="when">feb. – may. 2023</p><h3>AllGenetics &amp; Biology</h3><p class="what">Sales and Marketing Assistant</p><p class="note">Una empresa de servicios genómicos de A Coruña, con contrato a tiempo completo. Aquí empieza mi lado comercial.</p></li><li class="chap"><span class="cn" aria-hidden="true">04</span><figure class="zoom cimg c-bioga"><button type="button" class="zb" aria-label="Ampliar foto: Recruiting members at a BIOGA event. «Asóciate» means «join us»."><img src="../img/164610813f.webp" alt="Pablo y dos compañeros con carteles que dicen Asóciate y Eu son bioger" width="900" height="723" loading="lazy" decoding="async"></button><figcaption>Captando socios en un evento de BIOGA.</figcaption></figure><div class="thumbs"><figure class="zoom th"><button type="button" class="zb" aria-label="Ampliar foto: The BIOGA team."><img src="../img/2c15c07770.webp" alt="Nueve personas posando delante de un fondo que dice bioga es futuro" width="520" height="317" loading="lazy" decoding="async"></button><figcaption>El equipo de BIOGA.</figcaption></figure><figure class="zoom th"><button type="button" class="zb" aria-label="Ampliar foto: BIOGA&#x27;s 15th anniversary, November 2025."><img src="../img/caf9a8fa79.webp" alt="Globos rojos con forma de número 15 delante de una pantalla" width="520" height="347" loading="lazy" decoding="async"></button><figcaption>15.º aniversario de BIOGA, noviembre de 2025.</figcaption></figure></div><p class="when">jun. 2023 – actualidad</p><h3>BIOGA – Clúster Tecnológico Empresarial de las Ciencias de la Vida</h3><p class="what">Seleccionado por su Junta Directiva</p><ul class="roles"><li>Project Manager | Communication and Marketing<span>sep. 2023 – feb. 2025</span></li><li>Business Strategy Manager<span>feb. 2025 – actualidad</span></li></ul></li><li class="chap cur"><span class="cn" aria-hidden="true">05</span><figure class="zoom cimg c-bt2"><button type="button" class="zb" aria-label="Ampliar foto: Presenting the programme in Santiago de Compostela, October 2026."><img src="../img/247a9c1a50.webp" alt="Pablo presentando junto a una diapositiva proyectada, visto desde detrás del público" width="880" height="1100" loading="lazy" decoding="async"></button><figcaption>Presentando el programa en Santiago de Compostela, octubre de 2026.</figcaption></figure><p class="when">ago. 2026 – actualidad</p><h3>Business Factory BioTrack</h3><p class="what">Business Factory BioTrack Manager</p><p class="note">En BIOGA, a la vez que el puesto de estrategia.</p></li></ol>
+    <div class="ctrl wrap"><button type="button" class="prev" aria-label="Anterior">←</button><button type="button" class="next" aria-label="Siguiente">→</button><span class="rbar" aria-hidden="true"><i></i></span></div>
+  </div>
+  <div class="wrap"><div class="par"><h3 class="h3k">En paralelo</h3><p class="parn">Al lado de cada etapa desde 2020.</p><ul class="parl"><li><span class="pw">sep. 2020 – actualidad</span><strong>FEBiotec</strong><span>Representante de Galicia</span></li><li><span class="pw">ene. 2021 – actualidad</span><strong>GalBiotec</strong><span>Cofundador y expresidente</span></li></ul></div></div>
+</section>
+
+<section class="cred grain sheet" id="credentials"><div class="wrap">
+  <div class="sh" data-n="06"><div><p class="kick"><b>06</b>Formación</p><h2>Sobre el papel</h2></div><p class="lead">La parte formal, para quien la necesite.</p></div>
+  <div class="cblock"><h3 class="ck"><span>Formación</span></h3><ol class="edl"><li class="ed rv"><span class="yr">2025 – 2026</span><h4>Máster en IA e Innovación, especialidad en Finanzas</h4><p class="inst">Founderz con Microsoft</p><p class="nt">Beca completa por concurso de la Fundación Princesa de Girona. Terminado en noviembre de 2026.</p></li><li class="ed rv"><span class="yr">2024 – 2025</span><h4>MBA in Biotechnology Business Management (MBIO)</h4><p class="inst">IFFE Business School</p><p class="nt">Proyecto final (NURA) con la máxima calificación.</p></li><li class="ed rv"><span class="yr">2026, en curso</span><h4>McKinsey.org Forward Program, Core Skills</h4><p class="inst">McKinsey.org</p></li><li class="ed rv"><span class="yr">2022 – 2023</span><h4>Formación de posgrado en Bioinformática</h4><p class="inst">Universidad Internacional de Valencia (VIU)</p><p class="nt">Metabarcoding y programación en shell.</p></li><li class="ed rv"><span class="yr">2018 – 2022</span><h4>Grado en Biotecnología, mención en Biotecnología Sanitaria</h4><p class="inst">Universidad de Santiago de Compostela</p></li></ol></div>
+  <div class="cgrid">
+    <div class="cblock"><h3 class="ck"><span>Cursos</span></h3><details class="fold cfold"><summary><span class="fc">6 cursos</span><span class="ft">Ver la lista</span><i aria-hidden="true"></i></summary><ul class="col"><li class="co"><strong>Venture Capital</strong><span>Escuela FEF con Modelandum · 2025</span></li><li class="co"><strong>Private Equity and Venture Capital</strong><span>SDA Bocconi en Coursera</span></li><li class="co"><strong>Business Angels and Startup Investment</strong><span>Startup Galicia · mar. 2026</span></li><li class="co"><strong>Biotech Venture Pathway: itinerarios de personal y de estudiantes</strong><span>EIT HEI Initiative (EIT Food) · 2025</span></li><li class="co"><strong>Scientific Entrepreneurship</strong><span>Università San Raffaele Roma, Healthpreneurs (EIT Health) · 2026</span></li><li class="co"><strong>Ciencia de datos y programación</strong><span>DataCamp, 10 certificados de curso</span></li></ul></details>
+      <h3 class="ck sm"><span>Distinciones</span></h3><ul class="dil"><li class="di"><i aria-hidden="true">✳</i><strong>Fundación Princesa de Girona</strong><span>Beca completa por concurso para el Máster en IA; miembro del Talent Generation Program</span></li><li class="di"><i aria-hidden="true">✳</i><strong>Nova Talent</strong><span>Red de talento a la que se entra por nominación de terceros y selección</span></li></ul></div>
+    <div class="cblock"><h3 class="ck"><span>Idiomas</span></h3><ul class="lgl"><li class="lg"><span class="ln">Español</span><span class="lv">Nativo</span></li><li class="lg"><span class="ln">Gallego</span><span class="lv">Nativo</span><span class="lc">CELGA 4 · validado oficialmente, MCER C1</span></li><li class="lg"><span class="ln">Inglés</span><span class="lv">Nivel profesional de trabajo</span><span class="lc">Cambridge B2</span></li><li class="lg"><span class="ln">Francés</span><span class="lv">Intermedio</span></li><li class="lg"><span class="ln">Portugués</span><span class="lv">Básico</span></li><li class="lg"><span class="ln">Catalán</span><span class="lv">Básico, comprensión</span><span class="lc">Autodidacta</span></li></ul></div>
+  </div>
+</div></section>
+
+<section class="beyond sheet" id="beyond"><div class="wrap">
+  <div class="sh" data-n="07"><div><p class="kick"><b>07</b>Más allá del trabajo</p><h2>Lo que no sale en <em>mi CV</em></h2></div></div>
+  <p class="blead rv">Seis cosas que solo sabrías tomando un café conmigo.</p>
+  <div class="six"><article class="fct rv"><figure class="pol2"><img src="../img/0eb44e4934.webp" alt="Pablo de niño, con equipación roja, corriendo con el balón en un campo de fútbol" width="640" height="840" loading="lazy" decoding="async"><figcaption>Donde aprendí qué es un equipo</figcaption><span class="inset"><img src="../img/86c5fb4f20.webp" alt="Pablo hoy, con la camiseta del Deportivo, en la grada del estadio de Riazor por la noche" width="560" height="700" loading="lazy" decoding="async"><em>Ahora, mejor asiento</em></span></figure><div class="ft"><h3>Fútbol desde los 3 años.</h3><p>Capitán más de una vez. Ahí aprendí a liderar, a escuchar y a animar a los demás. Ahora animo desde la grada de Riazor.</p></div></article><article class="fct rv"><figure class="pol2"><img src="../img/740602ab0c.webp" alt="Una carretera al atardecer vista desde el asiento de atrás de un coche, con la ruta en un móvil en el salpicadero" width="700" height="747" loading="lazy" decoding="async"><figcaption>Ruta revisada, plan B listo</figcaption></figure><div class="ft"><h3>No soy el amigo más gracioso. Soy el fiable.</h3><p>Organizo el viaje, me encargo del GPS y busco un plan B cuando algo se tuerce.</p></div></article><article class="fct rv"><figure class="pol2 tbox"><div class="term" role="img" aria-label="Una terminal: Pablo monta un PC que funciona a la primera, le parece sospechoso y lo vuelve a probar; después pone su casa en piloto automático para que recuerde lo que él olvida."><div class="tbar"><i></i><i></i><i></i><b>pablo@home: ~</b></div><pre><span class="tl in" data-d="0">&gt;&gt;&gt; pablo.build_pc()</span><span class="tl out" data-d="1">Leyendo todas las reseñas... hecho.</span><span class="tl out" data-d="2">Funciona a la primera. Sospechoso.</span><span class="tl out" data-d="3">Probando otra vez.</span><span class="tl in" data-d="4">&gt;&gt;&gt; home.autopilot()</span><span class="tl out" data-d="5">Ahora la casa recuerda lo que yo olvido.</span></pre></div><figcaption>Proyecto de fin de semana</figcaption></figure><div class="ft"><h3>Generalista por convicción.</h3><p>Monto ordenadores desde adolescente y automatizo mi casa.</p></div></article><article class="fct rv"><figure class="pol2"><img src="../img/128bb61db5.webp" alt="Pablo mirando la costa, con la cámara colgada al cuello y molinos en los montes del fondo" width="1000" height="563" loading="lazy" decoding="async"><figcaption>Próxima parada: donde sea</figcaption></figure><div class="ft"><h3>Cada vez más viajes, a menudo solo.</h3><p>Viajo cada vez más, muchas veces solo, con la mochila a la espalda.</p></div></article><article class="fct rv"><figure class="pol2"><img src="../img/4e832748e9.webp" alt="Pablo con los brazos cruzados en un puerto al atardecer, con barcos amarrados detrás" width="659" height="1100" loading="lazy" decoding="async"><figcaption>Preguntando por qué, como siempre</figcaption></figure><div class="ft"><h3>Perfeccionista y, sobre todo, curioso.</h3><p>Ordenado hasta la obsesión. Lo que no entiendo, lo persigo hasta entenderlo. Mi cartera de inversión sigue el mismo método.</p></div></article><article class="fct rv"><figure class="pol2"><img src="../img/101172696f.webp" alt="Pablo sentado en una ladera al atardecer, con el mar y el sol bajo detrás" width="900" height="817" loading="lazy" decoding="async"><figcaption>Recargando antes de lo siguiente</figcaption></figure><div class="ft"><h3>Primero aprender, después compartirlo.</h3><p>Aprender es lo que más me mueve, sin línea de meta. Lo segundo es ayudar a los demás, por eso soy mentor y hago voluntariado.</p></div></article></div>
+</div></section>
+
+<div class="marq places" aria-hidden="true" data-tone="light"><div class="track"><span class="">Santiago de Compostela</span><span class="alt">Vigo</span><span class="">A Coruña</span><span class="alt">Bilbao</span><span class="">Madrid</span><span class="alt">León</span><span class="">Santiago de Compostela</span><span class="alt">Vigo</span><span class="">A Coruña</span><span class="alt">Bilbao</span><span class="">Madrid</span><span class="alt">León</span></div></div>
+
+<section class="contact grain" id="contact"><div class="sun2" aria-hidden="true"></div><div class="wrap">
+  <div class="sh" data-n="08"><div><p class="kick"><b>08</b>Contacto</p><h2>Escríbeme, <em>hablamos</em></h2></div><p class="lead">El correo es la forma más rápida de localizarme y de pedirme el CV. Contesto.</p></div>
+  <div class="cgrid3">
+    <div class="topics"><h3 class="h3k">Buenos motivos para escribir</h3><ol><li class="rv" style="--i:0"><a href="mailto:pablo.quinteiro.bernal@gmail.com?subject=Un%20proyecto%20biotech%20en%20Galicia"><span class="tn">01</span><p><strong>Un proyecto biotech en Galicia</strong> que necesita socios, un programa o alguien que sepa a quién llamar.</p><span class="ar" aria-hidden="true">↗</span></a></li><li class="rv" style="--i:1"><a href="mailto:pablo.quinteiro.bernal@gmail.com?subject=Una%20mesa%20redonda%2C%20una%20clase%20o%20un%20programa%20de%20mentor%C3%ADa"><span class="tn">02</span><p><strong>Una mesa redonda, una clase o un programa de mentoría</strong> donde sirva un biotecnólogo que trabaja con empresas.</p><span class="ar" aria-hidden="true">↗</span></a></li><li class="rv" style="--i:2"><a href="mailto:pablo.quinteiro.bernal@gmail.com?subject=El%20ecosistema%20biotech%20gallego"><span class="tn">03</span><p><strong>El ecosistema biotech gallego</strong> si quieres entenderlo más rápido que yo.</p><span class="ar" aria-hidden="true">↗</span></a></li><li class="rv" style="--i:3"><a href="mailto:pablo.quinteiro.bernal@gmail.com?subject=Un%20caf%C3%A9%20en%20Santiago%20o%20en%20Vigo"><span class="tn">04</span><p><strong>Un café en Santiago o en Vigo</strong> si pasas por aquí. Sé dónde están los buenos.</p><span class="ar" aria-hidden="true">↗</span></a></li></ol></div>
+    <div class="ccard rv">
+      <p class="cl">LinkedIn</p><a class="libtn" href="https://www.linkedin.com/in/pabloquinteirobernal" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4z"/></svg><span>Escríbeme por LinkedIn</span> ↗</a>
+      <p class="linote">Entro en LinkedIn casi todos los días. <a class="li" href="https://www.linkedin.com/in/pabloquinteirobernal" rel="noopener">linkedin.com/in/pabloquinteirobernal</a></p>
+      <p class="cl">Correo</p><a class="mail" href="mailto:pablo.quinteiro.bernal@gmail.com">pablo.quinteiro.bernal@gmail.com</a>
+      <div class="crow"><button type="button" class="copy" data-mail="pablo.quinteiro.bernal@gmail.com">Copiar dirección</button><a class="mailbtn" href="mailto:pablo.quinteiro.bernal@gmail.com">Escribir ahora ↗</a></div>
+      <div class="cmeta"><p>Galicia, España</p><p>Escríbeme en castellano, gallego o inglés.</p></div>
+    </div>
+  </div>
+</div>
+<footer class="foot"><div class="wrap">
+  <p class="bigsign">Open to grow!</p>
+  <div class="fmeta"><span>Pablo Quinteiro Bernal · Galicia, España</span><span>Actualizado: noviembre de 2026</span><a href="#top">Volver arriba ↑</a></div>
+</div></footer></section>
+<dialog class="lb" aria-label="Foto"><button type="button" class="x" aria-label="Cerrar">×</button>
+  <button type="button" class="lp" aria-label="Foto anterior">←</button><button type="button" class="ln" aria-label="Foto siguiente">→</button>
+  <img src="" alt=""><p aria-live="polite"><span class="lc"></span><span class="lk"></span></p></dialog>
+</main>
+<script>
+(function(){
+  var d=document, root=d.documentElement, calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add('js');
+  function $$(s,c){return [].slice.call((c||d).querySelectorAll(s));}
+
+
+  // ---- mobile menu
+  var mb=d.querySelector('.mbtn'), mn=d.getElementById('mnav');
+  if(mb&&mn){
+    $$('li',mn).forEach(function(li,i){li.style.setProperty('--i',i);});
+    function setMenu(o){mb.setAttribute('aria-expanded',o?'true':'false');mn.hidden=!o;d.body.classList.toggle('menu',o);mb.querySelector('.mbl').textContent=o?'Cerrar':'Menu';if(o){var f=mn.querySelector('a');if(f)f.focus({preventScroll:true});}}
+    mb.addEventListener('click',function(){setMenu(mn.hidden);});
+    $$('a',mn).forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+    d.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mn.hidden){setMenu(false);mb.focus();}});
+  }
+
+  // ---- section titles: wrap each word so it can rise
+  var wn=0;
+  $$('.sh h2, .contact h2').forEach(function(h){wn=0;(function wrap(node){[].slice.call(node.childNodes).forEach(function(n){
+    if(n.nodeType===3){var f=d.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(!t.trim()){f.appendChild(d.createTextNode(t));return;}
+      var o=d.createElement('span');o.className='h2w';var i=d.createElement('span');i.textContent=t;i.style.setProperty('--w',wn++);o.appendChild(i);f.appendChild(o);});node.replaceChild(f,n);}
+    else if(n.nodeType===1)wrap(n);});})(h);});
+  var ct=d.querySelector('.contact');
+  if(ct&&'IntersectionObserver' in window){var ioc2=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){ct.classList.add('in');ioc2.disconnect();}});},{threshold:.2});ioc2.observe(ct);} else if(ct)ct.classList.add('in');
+
+  // ---- reveal on entry
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    var ioc=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){$$('.rv',x.target).forEach(function(p){p.classList.add('in');});ioc.unobserve(x.target);}});},{rootMargin:'0px 0px -10% 0px',threshold:.05});
+    $$('.rv').forEach(function(el){if(el.parentNode.classList.contains('collage'))return;io.observe(el);});
+    $$('.collage').forEach(function(c){ioc.observe(c);});
+    window.addEventListener('load',function(){setTimeout(function(){var vh=window.innerHeight||800;$$('.rv:not(.in)').forEach(function(el){var r=(el.parentNode.classList.contains('collage')?el.parentNode:el).getBoundingClientRect();if(r.top<vh&&r.bottom>0)el.classList.add('in');});},900);});
+  } else { $$('.rv').forEach(function(el){el.classList.add('in');}); }
+
+  // ---- accordion: one project open at a time
+  var accs=$$('.acc');
+  function setAcc(a,open){a.classList.toggle('open',open);a.querySelector('button').setAttribute('aria-expanded',open?'true':'false');}
+  accs.forEach(function(a){a.querySelector('button').addEventListener('click',function(){
+    var was=a.classList.contains('open');accs.forEach(function(o){setAcc(o,false);});
+    if(!was){setAcc(a,true);
+      setTimeout(function(){var r=a.getBoundingClientRect();if(r.top<70||r.top>(window.innerHeight||800)*.55)window.scrollTo({top:window.pageYOffset+r.top-78,behavior:calm?'auto':'smooth'});},calm?0:420);}
+  });});
+  if(location.hash){var h=d.getElementById(location.hash.slice(1));if(h&&h.classList.contains('acc')){accs.forEach(function(o){setAcc(o,false);});setAcc(h,true);}}
+
+  // ---- sideways rails with arrows, drag and a progress bar
+  $$('.railwrap').forEach(function(w){
+    var rail=w.querySelector('.rail'), bar=w.querySelector('.rbar i'), moved=0, down=false, sx=0, sl=0;
+    function step(dir){var it=rail.children[0];rail.scrollBy({left:dir*(it.getBoundingClientRect().width+20),behavior:calm?'auto':'smooth'});}
+    w.querySelector('.prev').addEventListener('click',function(){step(-1);});
+    w.querySelector('.next').addEventListener('click',function(){step(1);});
+    rail.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){step(1);e.preventDefault();}if(e.key==='ArrowLeft'){step(-1);e.preventDefault();}});
+    function upd(){if(!bar)return;var max=rail.scrollWidth-rail.clientWidth, vis=rail.clientWidth/rail.scrollWidth;var p=max>0?rail.scrollLeft/max:1;bar.style.transform='translateX('+(p*(1-vis)*100)+'%) scaleX('+vis+')';}
+    rail.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
+    rail.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;down=true;moved=0;sx=e.clientX;sl=rail.scrollLeft;});
+    window.addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-sx;moved=Math.max(moved,Math.abs(dx));if(moved>6)rail.classList.add('drag');rail.scrollLeft=sl-dx;});
+    window.addEventListener('pointerup',function(){if(!down)return;down=false;setTimeout(function(){rail.classList.remove('drag');},0);});
+    rail.addEventListener('click',function(e){if(moved>6){e.stopPropagation();e.preventDefault();moved=0;}},true);
+  });
+
+  // ---- every photo on the page opens larger, with its caption; arrows and swipe walk through all of them
+  var figs=$$('figure.zoom'), lb=d.querySelector('dialog.lb'), cur=0;
+  function show(i){cur=(i+figs.length)%figs.length;var f=figs[cur], im=f.querySelector('img'), big=lb.querySelector('img'), fc=f.querySelector('figcaption');
+    big.src=im.src;big.alt=im.alt;lb.querySelector('.lc').textContent=fc?fc.textContent:'';lb.querySelector('.lk').textContent=(cur+1)+' / '+figs.length;}
+  if(lb&&lb.showModal){
+    figs.forEach(function(f,i){f.querySelector('.zb').addEventListener('click',function(){show(i);lb.showModal();});});
+    lb.querySelector('.x').addEventListener('click',function(){lb.close();});
+    lb.querySelector('.lp').addEventListener('click',function(){show(cur-1);});
+    lb.querySelector('.ln').addEventListener('click',function(){show(cur+1);});
+    lb.addEventListener('click',function(e){if(e.target===lb)lb.close();});
+    lb.addEventListener('keydown',function(e){if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1);});
+    var tx=null;lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+    lb.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));},{passive:true});
+  } else { figs.forEach(function(f){f.querySelector('.zb').setAttribute('tabindex','-1');}); }
+
+
+  // ---- header: switches to the light version over light sections, and marks the section you are in
+  var top=d.querySelector('.top'), tones=$$('[data-tone="light"]'), links=$$('.top nav a'), secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1));});
+  var ticking=false;
+  function onScroll(){ticking=false;var hb=top.getBoundingClientRect().bottom, y=hb+2, light=false;
+    tones.forEach(function(s){var r=s.getBoundingClientRect();if(r.top<=y&&r.bottom>y)light=true;});
+    top.classList.toggle('light',light);
+    var cur=-1, mid=(window.innerHeight||800)*.35;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<=mid)cur=i;});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur);if(i===cur)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});}
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
+  window.addEventListener('resize',onScroll);onScroll();
+
+  // ---- photos and section numbers reveal as they enter
+  $$('figure.zoom').forEach(function(f){if(!f.closest('.collage'))f.classList.add('rvp');});
+  if('IntersectionObserver' in window){
+    var iop=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');iop.unobserve(x.target);}});},{rootMargin:'0px 0px -6% 0px',threshold:.01});
+    $$('.rvp,.sh').forEach(function(el){iop.observe(el);});
+    // figures inside a closed project panel or the side rail are revealed when shown
+    window.addEventListener('load',function(){setTimeout(function(){$$('.rail .rvp').forEach(function(el){el.classList.add('in');});},600);});
+  } else { $$('.rvp,.sh').forEach(function(el){el.classList.add('in');}); }
+  $$('.acc button').forEach(function(b){b.addEventListener('click',function(){var a=b.closest('.acc');setTimeout(function(){$$('.rvp',a).forEach(function(el){el.classList.add('in');});},calm?0:120);});});
+
+  // ---- photo ribbon: duplicate the row once so the loop is seamless (the images are stored once)
+  var rb=d.querySelector('.ribbon .track');
+  if(rb){$$('img',rb).forEach(function(im){rb.appendChild(im.cloneNode(true));});}
+
+  // ---- polaroids: tap to bring one to the front
+  var pols=$$('.pol');pols.forEach(function(p){p.addEventListener('click',function(){var on=p.classList.contains('front');pols.forEach(function(o){o.classList.remove('front');});if(!on)p.classList.add('front');});});
+
+  // ---- copy the email address
+  var cp=d.querySelector('.copy');
+  if(cp)cp.addEventListener('click',function(){var t=cp.dataset.mail,done=function(){cp.textContent='Copiada';setTimeout(function(){cp.textContent='Copiar dirección';},1800);};
+    try{navigator.clipboard.writeText(t).then(done,function(){cp.textContent=t;});}catch(err){cp.textContent=t;}});
+
+  // ---- live time in Galicia
+  var ck=d.querySelector('[data-tz]');
+  if(ck){var tick=function(){try{ck.textContent=new Intl.DateTimeFormat('en-GB',{timeZone:ck.dataset.tz,hour:'2-digit',minute:'2-digit'}).format(new Date());d.documentElement.classList.add('tz');}catch(err){}};tick();setInterval(tick,20000);}
+
+  if(calm||!('IntersectionObserver' in window)) return;
+
+  // ---- thesis: words light up as the sentence enters
+  var big=d.querySelector('.big'), words=[];
+  if(big){
+    (function split(node){[].slice.call(node.childNodes).forEach(function(n){
+      if(n.nodeType===3){var f=d.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(function(t){
+        if(!t.trim()){f.appendChild(d.createTextNode(t));return;}var s=d.createElement('span');s.className='w';s.textContent=t;s.style.opacity=.26;words.push(s);f.appendChild(s);});
+        node.replaceChild(f,n);} else split(n);});})(big);
+    var th=[];for(var i=0;i<=40;i++)th.push(i/40);
+    var best=0;
+    new IntersectionObserver(function(es){es.forEach(function(x){
+      var r=Math.max(best,Math.min(1,x.intersectionRatio*1.25));best=r;var n=Math.round(r*words.length);
+      words.forEach(function(w,i){w.style.opacity=i<n?1:.26;});});},{threshold:th,rootMargin:'0px 0px -12% 0px'}).observe(big);
+  }
+  // ---- counters
+  var cio=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; cio.unobserve(x.target);
+    var el=x.target, end=+el.dataset.to, t0=null, dur=end>20?1300:700;
+    function stepc(t){ if(!t0)t0=t; var p=Math.min(1,(t-t0)/dur), k=1-Math.pow(1-p,3); el.textContent=Math.round(end*k); if(p<1)requestAnimationFrame(stepc); else el.textContent=end; }
+    el.textContent='0'; requestAnimationFrame(stepc); });},{threshold:.6});
+  $$('.v[data-to]').forEach(function(n){cio.observe(n);});
+
+
+  // ---- custom cursor and magnetic buttons (mouse only)
+  if(window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+    var cu=d.querySelector('.cursor'), cl=cu&&cu.querySelector('span'), cx=-100, cy=-100, kx=-100, ky=-100;
+    if(cu){root.classList.add('hascur');
+      window.addEventListener('pointermove',function(e){cx=e.clientX;cy=e.clientY;cu.classList.add('on');},{passive:true});
+      d.addEventListener('pointerleave',function(){cu.classList.remove('on');});
+      (function tick(){kx+=(cx-kx)*.6;ky+=(cy-ky)*.6;cu.style.transform='translate('+kx+'px,'+ky+'px)';requestAnimationFrame(tick);})();
+      window.addEventListener('blur',function(){cu.classList.remove('on');});d.addEventListener('mousedown',function(){cu.classList.add('press');});d.addEventListener('mouseup',function(){cu.classList.remove('press');});
+      d.addEventListener('pointerover',function(e){var t=e.target; if(t.closest&&t.closest('input,textarea,[contenteditable]')){cu.classList.remove('on');return;} cu.classList.add('on'); var z=t.closest&&t.closest('.zoom .zb'), r=t.closest&&t.closest('.rail'), a=t.closest&&t.closest('.acc h3 button'), l=t.closest&&t.closest('a,button');
+        cu.classList.remove('big','link');
+        if(z){cu.classList.add('big');cl.textContent='Ver';}
+        else if(a){cu.classList.add('big');cl.textContent=a.getAttribute('aria-expanded')==='true'?'Cerrar':'Abrir';}
+        else if(r){cu.classList.add('big');cl.textContent='Arrastra';}
+        else if(l){cu.classList.add('link');}});
+    }
+    $$('.pill,.copy,.ctrl button,.cue,.mail').forEach(function(m){m.classList.add('mag');
+      m.addEventListener('pointermove',function(e){var r=m.getBoundingClientRect();m.style.transform='translate('+((e.clientX-r.left-r.width/2)*.12)+'px,'+((e.clientY-r.top-r.height/2)*.14)+'px)';});
+      m.addEventListener('pointerleave',function(){m.style.transform='';});});
+  }
+  // ---- work: a photo follows the pointer over collapsed project rows (mouse only)
+  if(window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+    var pk=d.querySelector('.peek'), pki=pk&&pk.querySelector('img'), px=0, py=0, tx2=0, ty2=0, raf=0;
+    function loop(){tx2+=(px-tx2)*.18;ty2+=(py-ty2)*.18;pk.style.left=tx2+'px';pk.style.top=ty2+'px';raf=pk.classList.contains('on')?requestAnimationFrame(loop):0;}
+    $$('.acc').forEach(function(a){var im=a.querySelector('.gal img');if(!im||!pk)return;var b=a.querySelector('h3 button');
+      b.addEventListener('mouseenter',function(e){if(a.classList.contains('open'))return;pki.src=im.src;px=tx2=e.clientX+150;py=ty2=e.clientY;pk.classList.add('on');if(!raf)raf=requestAnimationFrame(loop);});
+      b.addEventListener('mousemove',function(e){px=e.clientX+150;py=e.clientY;if(a.classList.contains('open'))pk.classList.remove('on');});
+      b.addEventListener('mouseleave',function(){pk.classList.remove('on');});
+      b.addEventListener('click',function(){pk.classList.remove('on');});});
+  }
+  // ---- pointer: hero parallax and poster tilt (mouse only)
+  if(window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+    var hero=d.querySelector('.hero'), sun=d.querySelector('.hero .sun'), cut=d.querySelector('.cut'), nm=d.querySelector('.name');
+    hero.addEventListener('pointermove',function(ev){var r=hero.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;
+      sun.style.translate=(x*-26)+'px '+(y*-18)+'px'; nm.style.translate=(x*14)+'px '+(y*8)+'px'; cut.style.marginRight=(x*-10)+'px';});
+    $$('.poster').forEach(function(p){
+      p.addEventListener('pointermove',function(ev){var r=p.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;p.style.transform='perspective(900px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
+      p.addEventListener('pointerleave',function(){p.style.transform='';});});
+  }
+})();
+/* v6.8 terminal: type the lines once when the card scrolls into view */
+(function(){var t=document.querySelector('.term');if(!t)return;var ls=[].slice.call(t.querySelectorAll('.tl'));
+ var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+ function run(){t.classList.add('go');if(rm){ls.forEach(function(l){l.classList.add('on')});return;}
+  var i=0;(function next(){if(i>0)ls[i-1].classList.remove('cur');if(i>=ls.length){ls[ls.length-1].classList.add('cur');return;}
+   var l=ls[i],full=l.textContent,isIn=l.classList.contains('in');l.classList.add('on','cur');
+   if(isIn){l.textContent='';var k=0;(function ty(){l.textContent=full.slice(0,++k);if(k<full.length)setTimeout(ty,38);else{i++;setTimeout(next,380);}})();}
+   else{i++;setTimeout(next,520);}})();}
+ if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();run();}},{threshold:.4});o.observe(t);}else run();})();
+</script>
+<script data-goatcounter="https://pabloquinteirobernal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

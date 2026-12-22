@@ -500,6 +500,8 @@ html.x,html.x body{height:100%;overflow:hidden;overscroll-behavior:none;backgrou
 .hud .lang a{opacity:.72}
 @media (min-width:900px){.c7 .tx{bottom:calc(var(--bot) + 11dvh)}.ph5 img{object-position:20% 50%}.hw{height:min(16vw,31dvh);top:calc(var(--top) + 1dvh)}}
 @media (min-width:900px) and (max-height:740px){.nm0{font-size:min(14.4vw,19.5dvh)}}
+
+@media (min-width:900px){.ro{max-width:35vw}.pull{left:45vw}}
 </style>
 <noscript><meta http-equiv="refresh" content="0;url=read/"></noscript>
 <script>(function(){var r=document.documentElement;r.classList.add('js','x');if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))r.classList.add('xm')})()</script>
@@ -512,7 +514,7 @@ html.x,html.x body{height:100%;overflow:hidden;overscroll-behavior:none;backgrou
   <main class="cells">
 <section class="c c0" data-id="cover" aria-label="Pablo Quinteiro Bernal">
   <h1 class="nm0" aria-label="Pablo Quinteiro Bernal"><span>Pablo</span><span>Quinteiro</span><span>Bernal<i class="xast" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"><path d="M32 32L32.0 7.0"/><path d="M32 32L53.7 19.5"/><path d="M32 32L53.7 44.5"/><path d="M32 32L32.0 57.0"/><path d="M32 32L10.3 44.5"/><path d="M32 32L10.3 19.5"/></g></svg></i></span></h1>
-  <img class="xcut" src="../img/2cff73b46f.webp" alt="Retrato de Pablo Quinteiro Bernal, sonriendo con los brazos cruzados" width="1011" height="1416" decoding="async">
+  <img class="xcut" src="../img/2cff73b46f.webp" alt="Retrato de Pablo Quinteiro Bernal, sonriendo con los brazos cruzados" width="1011" height="1416" decoding="sync" fetchpriority="high">
   <div class="ro"><p class="role"><span>Business Factory BioTrack Manager en BIOGA</span><span>Cofundador de GalBiotec</span></p><p class="focus">Venture, estrategia e innovación en ciencias de la vida, tecnología e IA</p><p class="loc">Galicia, España</p></div>
   <button type="button" class="pull"><b aria-hidden="true"></b><span>Tira del hilo</span></button>
 </section>
@@ -764,7 +766,7 @@ html.x,html.x body{height:100%;overflow:hidden;overscroll-behavior:none;backgrou
   function layout(){var full=E[at]&&drawn>=E[at]-2;W=stage.clientWidth;H=stage.clientHeight;wide=W>=900;DPR=Math.min(Wn.devicePixelRatio||1,3);cv.width=W*DPR;cv.height=H*DPR;fly=null;dragT=null;cells.forEach(function(c){c.style.transform='none';c._v=-1;});pull.style.translate='';build();arc.lay();climb.lay();cam=home(at);drawn=full?E[at]:Math.min(drawn,E[at]);wake();}
   var lw0=0,lh0=0;Wn.addEventListener('resize',function(){clearTimeout(Wn._l);Wn._l=setTimeout(function(){if(stage.clientWidth!==lw0||stage.clientHeight!==lh0){lw0=stage.clientWidth;lh0=stage.clientHeight;layout();}},120);});
   function start(){lw0=stage.clientWidth;lh0=stage.clientHeight;layout();var i=IDS.indexOf(location.hash.slice(1));if(i>0){at=i;cam=home(i);drawn=A[i];tone(i);arrive(i);}else{tone(0);arrive(0);drawn=0;}wake();}
-  if(d.fonts&&d.fonts.load){var gone=false,s1=function(){if(!gone){gone=true;start();}};Promise.all([d.fonts.load('600 40px Bricolage'),d.fonts.load('italic 300 40px Fraunces'),d.fonts.load('400 16px "Instrument Sans"')]).then(s1,s1);setTimeout(s1,2500);}else start();
+  if(d.fonts&&d.fonts.load){var gone=false,s1=function(){if(!gone){gone=true;start();}};Promise.all([d.fonts.load('600 40px Bricolage'),d.fonts.load('italic 300 40px Fraunces'),d.fonts.load('400 16px "Instrument Sans"'),new Promise(function(ok){var c=$('.xcut');setTimeout(ok,1400);(c.decode?c.decode():Promise.resolve()).then(ok,ok);})]).then(s1,s1);setTimeout(s1,2500);}else start();
   Wn.addEventListener('hashchange',function(){var i=IDS.indexOf(location.hash.slice(1));if(i>=0&&i!==at)to(i);});
   Wn.__x={to:to,next:next,overview:function(){index(true);},get at(){return at;},get fly(){return !!fly;},get drawn(){return [drawn,E[at]];},screen:function(){var o=[];for(var i=0;i<=idx(drawn);i++)o.push([P[i][0]-cam.x+W/2,P[i][1]-cam.y+H/2]);return o.filter(function(p){return p[0]>=0&&p[0]<=W&&p[1]>=0&&p[1]<=H;});}};
 })();
